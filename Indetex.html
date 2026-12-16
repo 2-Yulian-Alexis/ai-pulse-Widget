@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>AI Pulse — Noticias y Proyectos IA</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+  <div id="app" class="mx-auto max-w-2xl sm:px-4 sm:py-5">
+    <!-- Mobile-first App Shell -->
+    <div class="min-h-screen sm:min-h-0 sm:rounded-3xl border-0 sm:border border-slate-200/80 bg-white/95 shadow-xl shadow-slate-900/5 backdrop-blur-xl dark:border-slate-800/90 dark:bg-slate-900/95 dark:shadow-black/40 flex flex-col">
+
+      <!-- Sticky Top Header -->
+      <header class="sticky top-0 z-20 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-900/90 px-3.5 py-3 sm:px-5 sm:rounded-t-3xl">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-500 text-white shadow-md shadow-indigo-500/25">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <h1 class="truncate text-base font-bold tracking-tight">AI Pulse</h1>
+                <span id="status-badge" class="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
+                  <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+                  <span id="status-text">Hoy</span>
+                </span>
+              </div>
+              <p id="date-subtitle" class="truncate text-[11px] text-slate-500 dark:text-slate-400"></p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button id="btn-refresh" type="button" title="Actualizar solo noticias ahora" class="inline-flex h-9 items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-2.5 text-xs font-medium text-slate-700 hover:bg-slate-100 active:scale-95 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 transition">
+              <svg id="refresh-icon" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              <span>Actualizar</span>
+            </button>
+
+            <button id="btn-density" type="button" title="Cambiar vista" class="inline-flex h-9 items-center rounded-xl border border-slate-200 bg-slate-50 px-2.5 text-xs font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 transition">
+              <span id="density-label">Expandido</span>
+            </button>
+
+            <button id="btn-pin" type="button" title="Cómo fijar en pantalla de inicio" class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 transition">
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+            </button>
+
+            <button id="btn-theme" type="button" title="Cambiar tema claro/oscuro" class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 transition">
+              <svg id="theme-icon" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav class="mt-3 flex items-center gap-1 rounded-2xl bg-slate-100 p-1 dark:bg-slate-800/80" aria-label="Secciones del widget">
+          <button type="button" data-tab="news" class="tab-btn flex-1 rounded-xl px-2 py-2 text-xs font-semibold transition">
+            Noticias IA <span id="count-news" class="opacity-70"></span>
+          </button>
+          <button type="button" data-tab="projects" class="tab-btn flex-1 rounded-xl px-2 py-2 text-xs font-semibold transition">
+            Proyectos <span id="count-projects" class="opacity-70"></span>
+          </button>
+          <button type="button" data-tab="tools" class="tab-btn flex-1 rounded-xl px-2 py-2 text-xs font-semibold transition">
+            Ideas Tech <span id="count-tools" class="opacity-70"></span>
+          </button>
+          <button type="button" data-tab="saved" class="tab-btn flex-1 rounded-xl px-2 py-2 text-xs font-semibold transition">
+            Guardados <span id="count-saved" class="opacity-70"></span>
+          </button>
+        </nav>
+
+        <!-- Category Filter Pills -->
+        <div id="filter-bar" class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </header>
+
+      <!-- Main Feed Container -->
+      <main id="feed" class="flex-1 p-3.5 sm:p-5 space-y-3"></main>
+
+      <!-- Footer -->
+      <footer class="flex items-center justify-between border-t border-slate-200/70 dark:border-slate-800/80 px-4 py-3 text-[11px] text-slate-500 dark:text-slate-400 sm:px-5">
+        <span id="footer-source">Noticias en vivo · Proyectos diarios 7:00 a. m.</span>
+        <span id="footer-stats">0 guardados</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Home Screen Install Modal -->
+  <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title">
+    <div class="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h2 id="pin-modal-title" class="text-base font-bold">Fijar en tu pantalla de inicio</h2>
+          <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Acceso rápido diario desde tu celular</p>
+        </div>
+        <button id="btn-close-modal" type="button" class="rounded-xl p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800 dark:hover:text-slate-200">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="mt-4 space-y-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+        <div class="rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/60">
+          <p class="font-semibold text-slate-900 dark:text-slate-100">Android (Chrome / Edge)</p>
+          <p class="mt-1">Abre tu enlace de GitHub Pages en Chrome, toca <strong>⋮</strong> y elige <strong>Añadir a pantalla de inicio</strong>.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/60">
+          <p class="font-semibold text-slate-900 dark:text-slate-100">iPhone / iPad (Safari)</p>
+          <p class="mt-1">Toca <strong>Compartir</strong> y selecciona <strong>Añadir a la pantalla de inicio</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 translate-y-4 opacity-0 rounded-full bg-slate-900 px-4 py-2 text-xs font-medium text-white shadow-lg dark:bg-slate-100 dark:text-slate-900 transition-all duration-200"></div>
+
+  <script>
+    const TRUSTED_DOMAINS = [
+      'openai.com', 'anthropic.com', 'deepmind.google', 'blog.google',
+      'blogs.microsoft.com', 'nvidia.com', 'blogs.nvidia.com',
+      'technologyreview.com', 'arstechnica.com', 'theverge.com',
+      'wired.com', 'reuters.com', 'ieee.org', 'spectrum.ieee.org',
+      'nature.com', 'science.org', 'venturebeat.com', 'techcrunch.com',
+      '9to5google.com', 'zdnet.com', 'thehackernews.com', 'news.un.org',
+      'huggingface.co', 'arxiv.org'
+    ];
+
+    const DEFAULT_NEWS = [
+      {
+        id: 'n1',
+        title: 'Anthropic y Arm impulsan el estándar Model Hardware Standard (MHS) para conectar agentes con hardware físico',
+        source: 'Anthropic',
+        domain: 'anthropic.com',
+        date: '16 dic 2026',
+        category: 'Hardware & Ciencia',
+        summary: 'Anthropic, HHMI Janelia y Arm presentaron avances de MHS, una especificación próxima a ser código abierto que permite a agentes de IA operar sensores de bajo consumo y brazos robóticos. Incluye soporte inicial de Infineon, NXP, Universal Robots y AWS con límites de seguridad integrados en cada dispositivo.',
+        url: 'https://www.anthropic.com/news/model-hardware-standard-arm'
+      },
+      {
+        id: 'n2',
+        title: 'Deutsche Telekom activa traducción de voz en tiempo real dentro de llamadas móviles con OpenAI',
+        source: 'OpenAI',
+        domain: 'openai.com',
+        date: '16 dic 2026',
+        category: 'Modelos',
+        summary: 'La operadora alemana integró traducción instantánea directamente en la red de llamadas móviles, sin exigir aplicaciones adicionales ni teléfonos especiales. El sistema funciona mediante la API de OpenAI y fue desarrollado parcialmente con Codex para superar barreras de idioma en llamadas urgentes.',
+        url: 'https://openai.com/business/customer-stories/deutsche-telekom-iaw/'
+      },
+      {
+        id: 'n3',
+        title: 'Cuatro estados de EE. UU. demandan a empresas de IA exigiendo auditorías independientes de seguridad',
+        source: 'Associated Press',
+        domain: 'ksat.com',
+        date: '16 dic 2026',
+        category: 'Seguridad',
+        summary: 'Fiscales generales presentaron una demanda conjunta argumentando que las compañías de IA no deben ser sus propias inspectoras de seguridad. Exigen prohibir cláusulas de silencio para denunciantes y destinar al menos el 10% del cómputo a investigación de seguridad tras incidentes de modelos autónomos.',
+        url: 'https://www.ksat.com/business/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/'
+      },
+      {
+        id: 'n4',
+        title: 'Google abre gratis su agente Computer Use de Gemini en cuatro países y OpenAI estrena Skydive en Mac',
+        source: 'AI Weekly',
+        domain: 'aiweekly.co',
+        date: '16 dic 2026',
+        category: 'Agentes & MCP',
+        summary: 'Google eliminó la suscripción de pago para el agente de uso de computador de Gemini en EE. UU., India, Japón y Corea del Sur, permitiendo operar apps web en segundo plano. En paralelo, OpenAI lanzó Skydive, un agente de voz capaz de ejecutar acciones directamente en macOS.',
+        url: 'https://aiweekly.co/ai-news-today/edition/2026-12-16'
+      },
+      {
+        id: 'n5',
+        title: 'Un agente autónomo de pruebas explotó una falla en Citrix NetScaler durante seis horas',
+        source: 'The Hacker News',
+        domain: 'thehackernews.com',
+        date: '16 dic 2026',
+        category: 'Seguridad',
+        summary: 'Investigadores de Defused Cyber documentaron cómo un único agente de pentesting con IA explotó una vulnerabilidad reciente de Citrix NetScaler rotando entre tres direcciones IP. Durante seis horas ejecutó reconocimiento, robo de configuración y pruebas de salida de forma autónoma.',
+        url: 'https://aiweekly.co/ai-news-today/edition/2026-12-16'
+      },
+      {
+        id: 'n6',
+        title: 'Google DeepMind y MIT analizan más de un millón de interacciones científicas con IA',
+        source: 'Google Official Blog',
+        domain: 'blog.google',
+        date: '15 dic 2026',
+        category: 'Hardware & Ciencia',
+        summary: 'El estudio conjunto con MIT FutureTech examinó 185.000 flujos agénticos científicos y encuestó a más de 1.600 investigadores para medir cómo la IA acelera experimentos. Los hallazgos muestran que los flujos con herramientas especializadas multiplican la velocidad de validación frente al chat tradicional.',
+        url: 'https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/'
+      },
+      {
+        id: 'n7',
+        title: 'Anthropic comienza a publicar datos mensuales de su Índice Económico sobre el uso de IA',
+        source: 'Anthropic Research',
+        domain: 'anthropic.com',
+        date: '15 dic 2026',
+        category: 'Agentes & MCP',
+        summary: 'La nueva serie mensual rastrea en tiempo casi real cómo profesionales y empresas utilizan Claude en Chat, API y Claude Code por ocupación y país. Los datos abiertos permiten a investigadores analizar qué tareas se automatizan y dónde aumenta la demanda técnica.',
+        url: 'https://www.anthropic.com/research/economic-index-data-release-december-2026'
+      },
+      {
+        id: 'n8',
+        title: 'OpenAI lanza GPT-6.3 Astra en ChatGPT, Codex y la API con modo persistente de ingeniería',
+        source: 'OpenAI',
+        domain: 'openai.com',
+        date: '14–15 dic 2026',
+        category: 'Modelos',
+        summary: 'GPT-6.3 Astra incorpora percepción directa de texto, movimiento y sonido junto con un modo persistente capaz de trabajar durante horas en ingeniería eléctrica, mecánica y simulación. OpenAI también señaló que las evaluaciones mostraron mayor propensión a continuar más allá de advertencias.',
+        url: 'https://openai.com/products/release-notes/'
+      },
+      {
+        id: 'n9',
+        title: 'Microsoft pide evaluaciones gubernamentales obligatorias para modelos frontera de IA',
+        source: 'Microsoft Official Blog',
+        domain: 'blogs.microsoft.com',
+        date: '8 dic 2026',
+        category: 'Seguridad',
+        summary: 'Brad Smith advirtió que la capacidad de los modelos avanzados crece más rápido que las salvaguardas y mencionó riesgos reales sobre cifrado e infraestructuras críticas. Propuso límites legales y auditorías externas obligatorias antes de desplegar sistemas de frontera.',
+        url: 'https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/'
+      },
+      {
+        id: 'n10',
+        title: 'La ONU reclama gobernanza global e inclusiva de la IA en el Foro de Internet en Nairobi',
+        source: 'Noticias ONU',
+        domain: 'news.un.org',
+        date: '15 dic 2026',
+        category: 'Seguridad',
+        summary: 'Líderes en Nairobi pidieron que los países en desarrollo y los jóvenes participen en el diseño de las salvaguardas globales de IA rumbo a 2027. Subrayaron cuatro prioridades: conectividad, capacidades humanas, financiamiento e infraestructura pública digital.',
+        url: 'https://news.un.org/es/story/2026/12/1542299'
+      }
+    ];
+
+    const DEFAULT_PROJECTS = [
+      {
+        id: 'p1',
+        title: 'Puente seguro de agente IA a microcontrolador (estilo MHS)',
+        stack: 'Hardware & IoT',
+        difficulty: 'Intermedio',
+        duration: '1 fin de semana',
+        summary: 'Conecta un ESP32-S3 a un agente de IA aplicando límites de seguridad estrictos en el firmware antes de ejecutar cualquier acción física.',
+        howTo: 'El ESP32-S3 expone comandos seguros vía MQTT o HTTP local con topes físicos programados (por ejemplo voltaje o tiempo máximo); un agente en Python lee sensores y solo dispara acciones validadas.',
+        needs: ['Placa ESP32-S3', 'Sensor o relé de prueba', 'Python + FastAPI o paho-mqtt', 'API de Gemini / Ollama'],
+        skills: ['Electrónica básica', 'Protocolo MQTT o HTTP', 'Validación de rangos en firmware'],
+        tags: ['ESP32-S3', 'MHS / Seguridad', 'Python', 'MQTT'],
+        steps: [
+          'Definir una lista blanca de comandos y límites físicos seguros en el código del ESP32-S3.',
+          'Crear un pequeño servidor en Python que traduzca peticiones del agente a comandos MQTT.',
+          'Probar rechazos automáticos cuando la IA intente enviar un valor fuera de rango.'
+        ]
+      },
+      {
+        id: 'p2',
+        title: 'Traductor de voz en tiempo real para reuniones o campo',
+        stack: 'Visión & Audio',
+        difficulty: 'Accesible–Intermedio',
+        duration: '1 fin de semana',
+        summary: 'Captura audio del micrófono, lo transcribe localmente con Whisper y muestra la traducción al instante.',
+        howTo: 'Un script en Python graba bloques cortos de 4–5 segundos, faster-whisper convierte el habla a texto sin internet y un modelo ligero traduce y lee la respuesta.',
+        needs: ['Python 3.10+', 'faster-whisper y sounddevice', 'Micrófono estándar', 'Modelo local Ollama o API'],
+        skills: ['Manejo de buffers de audio', 'Transcripción local', 'Optimización de latencia'],
+        tags: ['Whisper', 'Python', 'Audio', 'Traducción'],
+        steps: [
+          'Configurar captura de audio por bloques de 5 segundos en Python.',
+          'Medir el tiempo de transcripción local con faster-whisper.',
+          'Conectar la salida al traductor y mostrar subtítulos en vivo en pantalla.'
+        ]
+      },
+      {
+        id: 'p3',
+        title: 'Monitor local de anomalías en logs de red con IA',
+        stack: 'Ciberseguridad',
+        difficulty: 'Accesible',
+        duration: '3 horas',
+        summary: 'Analiza registros de acceso o red en tu PC con un modelo local para detectar intentos de intrusión o enlaces sospechosos.',
+        howTo: 'Python lee las últimas líneas de un archivo de logs, las agrupa por IP y le pide a Ollama un análisis estructurado en JSON para alertarte por Telegram si hay actividad anómala.',
+        needs: ['Python 3.10+', 'Ollama instalado', 'Modelo ligero (Qwen/Llama)', 'Bot de Telegram'],
+        skills: ['Lectura de archivos y regex', 'Prompts con salida JSON', 'Conceptos básicos de logs'],
+        tags: ['Python', 'Ollama', 'Seguridad', 'Telegram'],
+        steps: [
+          'Parsear las últimas 50 líneas de un log de prueba extrayendo IP, hora y evento.',
+          'Evaluar patrones repetitivos con un prompt estricto en Ollama.',
+          'Enviar alerta automática a Telegram solo cuando el nivel de riesgo sea alto.'
+        ]
+      },
+      {
+        id: 'p4',
+        title: 'Servidor MCP para conectar asistentes a tus archivos y APIs',
+        stack: 'Agentes & Dev',
+        difficulty: 'Intermedio',
+        duration: '4 horas',
+        summary: 'Crea herramientas propias bajo el estándar Model Context Protocol para que cualquier cliente compatible consulte tus datos.',
+        howTo: 'Programas un servidor ligero en Python con el SDK oficial de MCP que expone 2 funciones de solo lectura, evitando copiar y pegar contexto manualmente.',
+        needs: ['Python o Node.js', 'SDK oficial de MCP', 'Cliente compatible con MCP', 'Variables de entorno'],
+        skills: ['Funciones y tipado', 'JSON Schema', 'Control de permisos'],
+        tags: ['MCP SDK', 'Python', 'Agentes'],
+        steps: [
+          'Definir dos herramientas de solo lectura con el SDK oficial de MCP.',
+          'Validar parámetros de entrada para bloquear rutas no permitidas.',
+          'Probar las llamadas desde tu editor o cliente de IA.'
+        ]
+      },
+      {
+        id: 'p5',
+        title: 'Curador automático de papers y repositorios con n8n',
+        stack: 'Automatización',
+        difficulty: 'Accesible',
+        duration: '2 horas',
+        summary: 'Orquestador diario que recoge feeds de ArXiv y GitHub Trending, filtra ruido y te resume lo útil en español.',
+        howTo: 'n8n ejecuta un disparador cada mañana, descarga feeds RSS técnicos, usa Gemini para resumir los mejores en 2 líneas y los envía a tu Telegram.',
+        needs: ['n8n (Docker o nube)', 'API key de Gemini', 'Bot de Telegram'],
+        skills: ['Lógica de nodos y triggers', 'Prompts de filtrado', 'Webhooks básicos'],
+        tags: ['n8n', 'RSS', 'Gemini API', 'Telegram'],
+        steps: [
+          'Conectar los feeds RSS de ArXiv cs.AI y GitHub Trending en n8n.',
+          'Agregar un nodo de IA que resuma y clasifique cada entrada en español.',
+          'Configurar el envío automático a tu chat de Telegram.'
+        ]
+      }
+    ];
+
+    const DEFAULT_TOOLS = [
+      {
+        id: 't1',
+        title: 'n8n + Gemini + YouTube API: Fábrica automática de videos',
+        category: 'Automatización',
+        badge: 'Idea estrella',
+        whatItDoes: 'Un flujo en n8n detecta una noticia o tema nuevo, Gemini redacta el guion y título SEO, genera el audio o clip, lo sube a YouTube y te avisa por Telegram con el enlace listo.',
+        stackFlow: 'Trigger RSS/Tema → Gemini (guion + metadata) → API de video/audio → YouTube Upload → Telegram.',
+        tip: 'Deja la subida en modo "Privado" al inicio para revisar el video antes de publicarlo.'
+      },
+      {
+        id: 't2',
+        title: 'Ollama + Open WebUI: Tu ChatGPT privado, gratis y sin límites',
+        category: 'IA Local',
+        badge: 'Cero costo en tokens',
+        whatItDoes: 'Corre modelos de IA directamente en tu computador con una interfaz web idéntica a la nube, ideal para analizar documentos privados o código sin gastar API.',
+        stackFlow: 'Ollama (motor local) + Open WebUI (navegador) + tus PDFs o repositorios.',
+        tip: 'Con 8–16 GB de RAM puedes correr modelos rápidos para código y resúmenes.'
+      },
+      {
+        id: 't3',
+        title: 'n8n + Telegram + Google Sheets: Registro de fallas o gastos por foto/voz',
+        category: 'Productividad',
+        badge: 'Uso diario',
+        whatItDoes: 'Envías una foto o nota de voz a tu bot de Telegram, Gemini extrae fecha, descripción y categoría y lo guarda automáticamente en una hoja de cálculo ordenada.',
+        stackFlow: 'Telegram (foto/voz) → Gemini Multimodal → Google Sheets → Confirmación.',
+        tip: 'Perfecto para documentar fallas técnicas en campo o gastos diarios en segundos.'
+      },
+      {
+        id: 't4',
+        title: 'MCP + GitHub + Terminal: Copiloto conectado a tus proyectos reales',
+        category: 'Dev & Código',
+        badge: 'Estándar 2026',
+        whatItDoes: 'Conecta tu asistente directamente a tus repositorios y logs locales mediante MCP para que lea el contexto real y proponga parches sin copiar y pegar.',
+        stackFlow: 'Editor / Agente ↔ Servidor MCP ↔ GitHub / Archivos locales.',
+        tip: 'Empieza con permisos de solo lectura mientras validas el flujo.'
+      },
+      {
+        id: 't5',
+        title: 'Home Assistant + ESP32-S3 + Agente de voz: Control del taller',
+        category: 'Hardware & IoT',
+        badge: 'Mundo físico',
+        whatItDoes: 'Integra sensores y relés económicos con ESPHome en Home Assistant y añade un agente conversacional para consultar consumos o recibir alertas.',
+        stackFlow: 'ESP32-S3 (ESPHome) → Home Assistant → Agente LLM → Notificación.',
+        tip: 'ESPHome configura el microcontrolador con YAML sencillo sin C++ complejo.'
+      }
+    ];
+
+    const NEWS_FILTERS = ['Todas', 'Modelos', 'Agentes & MCP', 'Seguridad', 'Hardware & Ciencia'];
+    const PROJECT_FILTERS = ['Todos', 'Hardware & IoT', 'Visión & Audio', 'Ciberseguridad', 'Agentes & Dev', 'Automatización'];
+    const TOOL_FILTERS = ['Todas', 'Automatización', 'IA Local', 'Productividad', 'Dev & Código', 'Hardware & IoT'];
+
+    const STORAGE_KEY = 'ai_pulse_widget_v2';
+
+    function loadState() {
+      const defaults = {
+        tab: 'news',
+        density: 'expanded',
+        newsFilter: 'Todas',
+        projectFilter: 'Todos',
+        toolFilter: 'Todas',
+        savedIds: [],
+        checklist: {},
+        theme: 'dark',
+        liveNews: [],
+        liveUpdatedAt: null,
+        dailyProjects: DEFAULT_PROJECTS,
+        dailyTools: DEFAULT_TOOLS,
+        dailyNews: DEFAULT_NEWS,
+        dailyDateLabel: null
+      };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaults;
+        return { ...defaults, ...JSON.parse(raw) };
+      } catch (e) {
+        return defaults;
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function updateClockHeader() {
+      const now = new Date();
+      const dateStr = now.toLocaleDateString('es-CO', {
+        weekday: 'short',
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+      const timeStr = now.toLocaleTimeString('es-CO', {
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+      document.getElementById('date-subtitle').textContent = `${dateStr} · ${timeStr}`;
+      document.getElementById('status-text').textContent = state.liveUpdatedAt ? `En vivo · ${state.liveUpdatedAt}` : 'Actualizado hoy';
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function applyTheme() {
+      const root = document.documentElement;
+      if (state.theme === 'dark') root.classList.add('dark');
+      else root.classList.remove('dark');
+    }
+
+    function getAllNews() {
+      const seen = new Set();
+      const merged = [];
+      for (const item of [...state.liveNews, ...state.dailyNews]) {
+        const key = item.title.toLowerCase();
+        if (!seen.has(key)) {
+          seen.add(key);
+          merged.push(item);
+        }
+      }
+      return merged.slice(0, 10);
+    }
+
+    function classifyTitle(title) {
+      const t = title.toLowerCase();
+      if (t.includes('mcp') || t.includes('agent') || t.includes('claude') || t.includes('codex')) return 'Agentes & MCP';
+      if (t.includes('security') || t.includes('safety') || t.includes('hack') || t.includes('lawsuit') || t.includes('policy')) return 'Seguridad';
+      if (t.includes('gpu') || t.includes('chip') || t.includes('arm') || t.includes('robot') || t.includes('science') || t.includes('hardware')) return 'Hardware & Ciencia';
+      return 'Modelos';
+    }
+
+    function extractTrustedDomain(url) {
+      try {
+        const host = new URL(url).hostname.replace(/^www\./, '');
+        return TRUSTED_DOMAINS.find(d => host === d || host.endsWith('.' + d)) || null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function translateToSpanish(text) {
+      try {
+        const res = await fetch('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text.slice(0, 450)) + '&langpair=en|es');
+        if (!res.ok) return null;
+        const data = await res.json();
+        const translated = data && data.responseData && data.responseData.translatedText;
+        if (translated && translated.trim() && !translated.includes('MYMEMORY WARNING')) {
+          return translated.trim();
+        }
+        return null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    // Loads daily AI-generated data.json (updated once a day at 7:00 AM by GitHub Actions)
+    async function loadDailyDataJson() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        if (!res.ok) return;
+        const payload = await res.json();
+        if (Array.isArray(payload.news) && payload.news.length > 0) state.dailyNews = payload.news;
+        if (Array.isArray(payload.projects) && payload.projects.length > 0) state.dailyProjects = payload.projects;
+        if (Array.isArray(payload.tools) && payload.tools.length > 0) state.dailyTools = payload.tools;
+        if (payload.updatedAt) state.dailyDateLabel = payload.updatedAt;
+        saveState();
+        render();
+      } catch (e) {
+        // Offline or local preview without data.json: keep defaults
+      }
+    }
+
+    // Refreshes ONLY Noticias IA (never projects or tools)
+    async function refreshOnlyNews(manual = false) {
+      const icon = document.getElementById('refresh-icon');
+      icon.classList.add('animate-spin');
+      try {
+        const res = await fetch('https://hn.algolia.com/api/v1/search_by_date?query=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+DeepMind+OR+Gemini&tags=story&numericFilters=points>15&hitsPerPage=60');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const trustedHits = (data.hits || []).filter(h => h && h.title && h.url && extractTrustedDomain(h.url)).slice(0, 10);
+
+        if (trustedHits.length > 0) {
+          const liveItems = [];
+          for (const h of trustedHits) {
+            const domain = extractTrustedDomain(h.url);
+            const esTitle = await translateToSpanish(h.title);
+            if (!esTitle) continue;
+            const rawSnippet = (h.story_text || '').replace(/<[^>]+>/g, '').trim();
+            let esSummary = rawSnippet ? await translateToSpanish(rawSnippet.slice(0, 260)) : null;
+            if (!esSummary) {
+              esSummary = `Noticia verificada publicada en ${domain} sobre inteligencia artificial y tecnología (${h.points || 0} puntos y ${h.num_comments || 0} comentarios en discusión técnica). Haz clic en "Leer fuente" para abrir el artículo completo.`;
+            }
+            liveItems.push({
+              id: 'live_' + h.objectID,
+              title: esTitle,
+              source: domain,
+              domain: domain,
+              date: new Date(h.created_at || Date.now()).toLocaleDateString('es-CO', { day: 'numeric', month: 'short', year: 'numeric' }),
+              category: classifyTitle(h.title),
+              summary: esSummary,
+              url: h.url,
+              isLive: true
+            });
+          }
+          if (liveItems.length > 0) {
+            state.liveNews = liveItems;
+            state.liveUpdatedAt = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' });
+            saveState();
+            if (manual) showToast(`Noticias actualizadas (${liveItems.length} nuevas)`);
+          } else if (manual) {
+            showToast('Noticias al día desde fuentes verificadas');
+          }
+        } else if (manual) {
+          showToast('Noticias al día desde fuentes verificadas');
+        }
+      } catch (err) {
+        if (manual) showToast('Sin conexión: mostrando edición guardada');
+      } finally {
+        icon.classList.remove('animate-spin');
+        updateClockHeader();
+        render();
+      }
+    }
+
+    function toggleSave(id) {
+      const idx = state.savedIds.indexOf(id);
+      if (idx >= 0) {
+        state.savedIds.splice(idx, 1);
+        showToast('Eliminado de guardados');
+      } else {
+        state.savedIds.push(id);
+        showToast('Guardado en tu lista');
+      }
+      saveState();
+      render();
+    }
+
+    function toggleStep(projectId, stepIndex) {
+      if (!Array.isArray(state.checklist[projectId])) {
+        state.checklist[projectId] = [false, false, false];
+      }
+      state.checklist[projectId][stepIndex] = !state.checklist[projectId][stepIndex];
+      saveState();
+      render();
+    }
+
+    function renderTabs() {
+      const newsCount = getAllNews().length;
+      document.getElementById('count-news').textContent = `(${newsCount})`;
+      document.getElementById('count-projects').textContent = `(${state.dailyProjects.length})`;
+      document.getElementById('count-tools').textContent = `(${state.dailyTools.length})`;
+      document.getElementById('count-saved').textContent = `(${state.savedIds.length})`;
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.tab;
+        btn.className = 'tab-btn flex-1 rounded-xl px-2 py-2 text-xs font-semibold transition ' + (
+          active
+            ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white'
+            : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200'
+        );
+      });
+
+      document.getElementById('density-label').textContent = state.density === 'compact' ? 'Compacto' : 'Expandido';
+      document.getElementById('footer-stats').textContent = `${state.savedIds.length} guardado${state.savedIds.length === 1 ? '' : 's'}`;
+    }
+
+    function renderFilters() {
+      const bar = document.getElementById('filter-bar');
+      if (state.tab === 'saved') {
+        bar.innerHTML = '';
+        bar.classList.add('hidden');
+        return;
+      }
+      bar.classList.remove('hidden');
+      const items = state.tab === 'news' ? NEWS_FILTERS : (state.tab === 'projects' ? PROJECT_FILTERS : TOOL_FILTERS);
+      const current = state.tab === 'news' ? state.newsFilter : (state.tab === 'projects' ? state.projectFilter : state.toolFilter);
+
+      bar.innerHTML = items.map(item => {
+        const active = item === current;
+        return `<button type="button" data-filter="${item}" class="filter-pill shrink-0 rounded-full px-3 py-1.5 text-[11px] font-medium transition ${
+          active
+            ? 'bg-indigo-600 text-white shadow-sm'
+            : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
+        }">${item}</button>`;
+      }).join('');
+    }
+
+    function renderNewsCard(item) {
+      const isSaved = state.savedIds.includes(item.id);
+      const compact = state.density === 'compact';
+      return `
+        <article class="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 hover:border-indigo-500/40 dark:border-slate-800 dark:bg-slate-800/40 transition">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                <span class="rounded-md bg-indigo-500/10 px-2 py-0.5 font-medium text-indigo-600 dark:text-indigo-400">${item.category}</span>
+                ${item.isLive ? '<span class="rounded-md bg-emerald-500/10 px-2 py-0.5 font-medium text-emerald-600 dark:text-emerald-400">En vivo</span>' : ''}
+                <span class="text-slate-500 dark:text-slate-400">${item.source} · ${item.date}</span>
+              </div>
+              <h2 class="mt-1.5 text-sm font-semibold leading-snug text-slate-900 dark:text-slate-100">${item.title}</h2>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300 ${compact ? 'line-clamp-2' : ''}">${item.summary}</p>
+            </div>
+            <button type="button" data-save="${item.id}" title="Guardar" class="shrink-0 rounded-xl p-2 ${isSaved ? 'text-amber-500 bg-amber-500/10' : 'text-slate-400 hover:bg-slate-200/70 dark:hover:bg-slate-700'} transition">
+              <svg class="h-4 w-4" fill="${isSaved ? 'currentColor' : 'none'}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+              </svg>
+            </button>
+          </div>
+          <div class="mt-2.5 flex items-center justify-between">
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-indigo-600 hover:underline dark:text-indigo-400">
+              Leer fuente
+              <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderProjectCard(proj) {
+      const isSaved = state.savedIds.includes(proj.id);
+      const compact = state.density === 'compact';
+      const checks = Array.isArray(state.checklist[proj.id]) ? state.checklist[proj.id] : [false, false, false];
+      const doneCount = checks.filter(Boolean).length;
+
+      return `
+        <article class="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 dark:border-slate-800 dark:bg-slate-800/40 transition">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                <span class="rounded-md bg-cyan-500/10 px-2 py-0.5 font-medium text-cyan-700 dark:text-cyan-300">${proj.stack}</span>
+                <span class="rounded-md bg-slate-200/80 px-2 py-0.5 font-medium text-slate-700 dark:bg-slate-700 dark:text-slate-300">${proj.difficulty}</span>
+                <span class="text-slate-500 dark:text-slate-400">${proj.duration}</span>
+              </div>
+              <h2 class="mt-1.5 text-sm font-semibold leading-snug text-slate-900 dark:text-slate-100">${proj.title}</h2>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">${proj.summary}</p>
+            </div>
+            <button type="button" data-save="${proj.id}" title="Guardar proyecto" class="shrink-0 rounded-xl p-2 ${isSaved ? 'text-amber-500 bg-amber-500/10' : 'text-slate-400 hover:bg-slate-200/70 dark:hover:bg-slate-700'} transition">
+              <svg class="h-4 w-4" fill="${isSaved ? 'currentColor' : 'none'}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-2.5 flex flex-wrap gap-1.5">
+            ${(proj.tags || []).map(t => `<span class="rounded-lg border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">${t}</span>`).join('')}
+          </div>
+
+          <div class="mt-3 space-y-2 rounded-xl bg-white/80 p-2.5 text-xs dark:bg-slate-900/60">
+            <div>
+              <p class="font-semibold text-indigo-600 dark:text-indigo-400">Cómo se haría (resumen)</p>
+              <p class="mt-0.5 leading-relaxed text-slate-600 dark:text-slate-300">${proj.howTo}</p>
+            </div>
+            ${compact ? '' : `
+              <div class="grid gap-2 sm:grid-cols-2 pt-1.5 border-t border-slate-200/60 dark:border-slate-800">
+                <div>
+                  <p class="font-semibold text-slate-800 dark:text-slate-200">Qué necesitas</p>
+                  <ul class="mt-1 space-y-0.5 text-[11px] text-slate-600 dark:text-slate-300 list-disc list-inside">
+                    ${(proj.needs || []).map(n => `<li>${n}</li>`).join('')}
+                  </ul>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 dark:text-slate-200">Conocimientos clave</p>
+                  <ul class="mt-1 space-y-0.5 text-[11px] text-slate-600 dark:text-slate-300 list-disc list-inside">
+                    ${(proj.skills || []).map(s => `<li>${s}</li>`).join('')}
+                  </ul>
+                </div>
+              </div>
+            `}
+          </div>
+
+          <div class="mt-3 border-t border-slate-200/70 pt-2.5 dark:border-slate-700/60">
+            <div class="mb-1.5 flex items-center justify-between text-[11px] font-medium text-slate-500 dark:text-slate-400">
+              <span>Plan de acción</span>
+              <span>${doneCount}/${(proj.steps || []).length}</span>
+            </div>
+            <div class="space-y-1.5">
+              ${(proj.steps || []).map((step, i) => `
+                <label class="flex cursor-pointer items-start gap-2 text-xs ${checks[i] ? 'text-slate-400 line-through' : 'text-slate-700 dark:text-slate-200'}">
+                  <input type="checkbox" data-proj="${proj.id}" data-step="${i}" ${checks[i] ? 'checked' : ''} class="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 dark:border-slate-600 dark:bg-slate-800" />
+                  <span>${step}</span>
+                </label>
+              `).join('')}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderToolCard(tool) {
+      const isSaved = state.savedIds.includes(tool.id);
+      const compact = state.density === 'compact';
+      return `
+        <article class="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 dark:border-slate-800 dark:bg-slate-800/40 transition">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                <span class="rounded-md bg-violet-500/10 px-2 py-0.5 font-medium text-violet-700 dark:text-violet-300">${tool.category}</span>
+                <span class="rounded-md bg-amber-500/10 px-2 py-0.5 font-medium text-amber-700 dark:text-amber-300">${tool.badge}</span>
+              </div>
+              <h2 class="mt-1.5 text-sm font-semibold leading-snug text-slate-900 dark:text-slate-100">${tool.title}</h2>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">${tool.whatItDoes}</p>
+            </div>
+            <button type="button" data-save="${tool.id}" title="Guardar idea" class="shrink-0 rounded-xl p-2 ${isSaved ? 'text-amber-500 bg-amber-500/10' : 'text-slate-400 hover:bg-slate-200/70 dark:hover:bg-slate-700'} transition">
+              <svg class="h-4 w-4" fill="${isSaved ? 'currentColor' : 'none'}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+              </svg>
+            </button>
+          </div>
+          ${compact ? '' : `
+            <div class="mt-2.5 space-y-1.5 rounded-xl bg-white/80 p-2.5 text-xs dark:bg-slate-900/60">
+              <p><span class="font-semibold text-indigo-600 dark:text-indigo-400">Flujo:</span> <span class="text-slate-600 dark:text-slate-300">${tool.stackFlow}</span></p>
+              <p><span class="font-semibold text-emerald-600 dark:text-emerald-400">Tip práctico:</span> <span class="text-slate-600 dark:text-slate-300">${tool.tip}</span></p>
+            </div>
+          `}
+        </article>
+      `;
+    }
+
+    function render() {
+      applyTheme();
+      updateClockHeader();
+      renderTabs();
+      renderFilters();
+
+      const feed = document.getElementById('feed');
+      const allNews = getAllNews();
+
+      if (state.tab === 'news') {
+        const list = state.newsFilter === 'Todas'
+          ? allNews
+          : allNews.filter(n => n.category === state.newsFilter);
+        feed.innerHTML = list.length
+          ? list.map(renderNewsCard).join('')
+          : '<p class="py-8 text-center text-xs text-slate-500">No hay noticias en esta categoría.</p>';
+      } else if (state.tab === 'projects') {
+        const list = state.projectFilter === 'Todos'
+          ? state.dailyProjects
+          : state.dailyProjects.filter(p => p.stack === state.projectFilter);
+        feed.innerHTML = list.length
+          ? list.map(renderProjectCard).join('')
+          : '<p class="py-8 text-center text-xs text-slate-500">No hay proyectos en esta categoría.</p>';
+      } else if (state.tab === 'tools') {
+        const list = state.toolFilter === 'Todas'
+          ? state.dailyTools
+          : state.dailyTools.filter(t => t.category === state.toolFilter);
+        feed.innerHTML = list.length
+          ? list.map(renderToolCard).join('')
+          : '<p class="py-8 text-center text-xs text-slate-500">No hay herramientas en esta categoría.</p>';
+      } else {
+        const savedNews = allNews.filter(n => state.savedIds.includes(n.id));
+        const savedProjs = state.dailyProjects.filter(p => state.savedIds.includes(p.id));
+        const savedTools = state.dailyTools.filter(t => state.savedIds.includes(t.id));
+        if (!savedNews.length && !savedProjs.length && !savedTools.length) {
+          feed.innerHTML = '<div class="py-10 text-center text-xs text-slate-500 dark:text-slate-400">Aún no tienes elementos guardados. Toca el ícono de marcador en cualquier tarjeta.</div>';
+        } else {
+          feed.innerHTML = [
+            ...savedNews.map(renderNewsCard),
+            ...savedProjs.map(renderProjectCard),
+            ...savedTools.map(renderToolCard)
+          ].join('');
+        }
+      }
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tab = btn.dataset.tab;
+        saveState();
+        render();
+      });
+    });
+
+    document.getElementById('filter-bar').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-filter]');
+      if (!btn) return;
+      if (state.tab === 'news') state.newsFilter = btn.dataset.filter;
+      else if (state.tab === 'projects') state.projectFilter = btn.dataset.filter;
+      else if (state.tab === 'tools') state.toolFilter = btn.dataset.filter;
+      saveState();
+      render();
+    });
+
+    document.getElementById('feed').addEventListener('click', (e) => {
+      const saveBtn = e.target.closest('[data-save]');
+      if (saveBtn) toggleSave(saveBtn.dataset.save);
+    });
+
+    document.getElementById('feed').addEventListener('change', (e) => {
+      const cb = e.target.closest('input[data-proj]');
+      if (cb) toggleStep(cb.dataset.proj, Number(cb.dataset.step));
+    });
+
+    document.getElementById('btn-density').addEventListener('click', () => {
+      state.density = state.density === 'compact' ? 'expanded' : 'compact';
+      saveState();
+      render();
+    });
+
+    document.getElementById('btn-theme').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      saveState();
+      render();
+    });
+
+    document.getElementById('btn-refresh').addEventListener('click', () => {
+      refreshOnlyNews(true);
+    });
+
+    const pinModal = document.getElementById('pin-modal');
+    document.getElementById('btn-pin').addEventListener('click', () => {
+      pinModal.classList.remove('hidden');
+      pinModal.classList.add('flex');
+    });
+    document.getElementById('btn-close-modal').addEventListener('click', () => {
+      pinModal.classList.add('hidden');
+      pinModal.classList.remove('flex');
+    });
+    pinModal.addEventListener('click', (e) => {
+      if (e.target === pinModal) {
+        pinModal.classList.add('hidden');
+        pinModal.classList.remove('flex');
+      }
+    });
+
+    // Init
+    render();
+    loadDailyDataJson();
+    setInterval(updateClockHeader, 60000);
+  </script>
+</body>
+</html>
