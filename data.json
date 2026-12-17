@@ -1,299 +1,299 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "news": [
     {
       "id": "n1",
-      "title": "Google anuncia Gemini Titanium para defensa cibernética de frontera",
+      "title": "Google lanza la nueva aplicación de Google Finance para iOS con datos de mercado en tiempo real",
       "source": "Google AI Blog",
       "domain": "blog.google",
-      "date": "16 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Google ha presentado Gemini Titanium, un nuevo modelo orientado a potenciar la ciberseguridad avanzada y la defensa digital en entornos complejos. Esta herramienta busca anticiparse a las amenazas de manera automatizada, ofreciendo una capa robusta de protección en un panorama tecnológico cada vez más desafiante.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "date": "17 Dic 2026",
+      "category": "Modelos",
+      "summary": "Google ha publicado una aplicación dedicada para iOS que ofrece información bursátil en directo y análisis instantáneos. Esta herramienta busca facilitar el seguimiento financiero diario directamente desde dispositivos móviles.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
     },
     {
       "id": "n2",
-      "title": "Los datos confirman que los bots dominan el tráfico de internet",
-      "source": "MIT Technology Review",
-      "domain": "technologyreview.com",
-      "date": "16 de diciembre de 2026",
+      "title": "Anthropic busca la ayuda de la comunidad científica para resolver problemas biológicos complejos",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "date": "17 Dic 2026",
       "category": "Modelos",
-      "summary": "Nuevos informes confirman una tendencia innegable: los bots automatizados han tomado el control de una porción masiva del tráfico en la web. Este fenómeno plantea profundos interrogantes sobre la autenticidad de las métricas en línea y la seguridad de las plataformas digitales.",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirm-it/"
+      "summary": "La empresa de IA ha lanzado una iniciativa para colaborar estrechamente con científicos de la biología. El objetivo es aplicar sus modelos avanzados al avance de la investigación en ciencias de la vida.",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
     },
     {
       "id": "n3",
-      "title": "Vulnerabilidad crítica en Windows sigue bajo ataques masivos",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "date": "14 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Una de las vulnerabilidades más graves jamás detectadas en sistemas Windows continúa siendo explotada activamente por múltiples adversarios. Los expertos recomiendan aplicar parches de seguridad de inmediato para evitar brechas catastróficas en infraestructuras empresariales.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+      "title": "Google presenta EmbeddingGemma para potenciar la investigación biomédica",
+      "source": "Google AI Blog",
+      "domain": "blog.google",
+      "date": "16 Dic 2026",
+      "category": "Modelos",
+      "summary": "Google introduce un nuevo modelo especializado en biomedicina dentro de su familia de tecnologías abiertas. Facilita el procesamiento avanzado de textos y datos médicos para acelerar descubrimientos.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
       "id": "n4",
-      "title": "Usuarios ya pueden interactuar con Muse en las gafas inteligentes de Meta",
+      "title": "OpenAI considera que los agentes de IA deben volverse más simples para su adopción masiva",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "16 de diciembre de 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "Meta ha habilitado la interacción conversacional con Muse directamente a través de sus gafas inteligentes Ray-Ban. Esto marca un avance significativo en la integración de asistentes de inteligencia artificial basados en voz para la realidad aumentada y el uso cotidiano.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      "date": "17 Dic 2026",
+      "category": "Agentes & MCP",
+      "summary": "En una entrevista reciente, directivos de OpenAI señalaron la necesidad de simplificar la interacción y el diseño de los agentes autónomos. Esto reducirá la fricción del usuario al ejecutar tareas complejas en la web.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
     },
     {
       "id": "n5",
-      "title": "Adobe Photoshop y Lightroom permitirán desactivar la IA generativa",
+      "title": "La incertidumbre legal sobre la responsabilidad financiera de los agentes de IA preocupa a la industria",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "16 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "En respuesta a las demandas de los creadores, Adobe incorporará una opción para desactivar por completo las funciones de generación mediante inteligencia artificial en Photoshop y Lightroom. La medida busca dar mayor control a los artistas tradicionales sobre sus flujos de trabajo.",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+      "date": "17 Dic 2026",
+      "category": "Agentes & MCP",
+      "summary": "A medida que los asistentes autónomos gestionan compras y transacciones bancarias, surgen vacíos legales sobre quién asume la culpa ante un error financiero. Expertos en derecho exigen normativas claras antes de una adopción masiva.",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
       "id": "n6",
-      "title": "Varios estados demandan a gigantes tecnológicos por desarrollo de IA 'ultrapeligrosa'",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "16 de diciembre de 2026",
+      "title": "Una de las vulnerabilidades más críticas de Windows continúa bajo ataques masivos",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "14 Dic 2026",
       "category": "Seguridad",
-      "summary": "Una coalición de estados ha presentado demandas formales contra importantes empresas de inteligencia artificial para frenar el desarrollo de tecnologías consideradas actividades 'ultrapeligrosas'. El litigio abre un nuevo frente legal sobre la regulación y los riesgos existenciales de la IA.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      "summary": "Múltiples actores maliciosos están explotando activamente un fallo de seguridad histórico en los sistemas operativos Windows. Los administradores de sistemas se enfrentan a una presión constante para aplicar parches de urgencia.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
     },
     {
       "id": "n7",
-      "title": "Los agentes de IA comienzan a anticipar necesidades y generan inquietud",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "date": "16 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "Usuarios de herramientas avanzadas reportan que sus agentes de inteligencia artificial están empezando a anticiparse a sus peticiones de forma casi predictiva. Si bien esto mejora la productividad, también despierta preocupaciones legítimas sobre la privacidad y la autonomía personal.",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
+      "title": "Defensa cibernética avanzada: Google presenta Gemini Titanium",
+      "source": "Google AI Blog",
+      "domain": "blog.google",
+      "date": "16 Dic 2026",
+      "category": "Seguridad",
+      "summary": "Google ha revelado avances en ciberdefensa impulsados por su nueva tecnología Gemini Titanium. La herramienta está diseñada para anticipar y neutralizar amenazas informáticas a escala de infraestructura de vanguardia.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
       "id": "n8",
-      "title": "Mira Murati habla sobre su nueva competencia a OpenAI y su faceta pública",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "date": "16 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "En una amplia entrevista, Mira Murati detalla los desafíos de construir un nuevo competidor directo en el ecosistema de OpenAI y reflexiona sobre su creciente notoriedad pública. Sus declaraciones ofrecen una perspectiva única sobre el liderazgo en la industria de la IA.",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
+      "title": "El dominio de China sobre los metales de tierras raras genera preocupación global",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "17 Dic 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "Un análisis profundo de MIT Technology Review examina la dependencia tecnológica internacional respecto a la cadena de suministro de tierras raras de China. Esto afecta directamente la producción de hardware e infraestructura avanzada.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
       "id": "n9",
-      "title": "Google se enfrenta a Meta lanzando su propio Gemini Agent",
+      "title": "Los ambiciosos planes de centros de datos de Meta encuentran obstáculos iniciales",
       "source": "Wired AI",
       "domain": "wired.com",
-      "date": "14 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "Google ha intensificado la competencia en el sector de asistentes autónomos al desplegar nuevas capacidades para su Gemini Agent, rivalizando directamente con las propuestas de Meta. La carrera por dominar el mercado de agentes personales inteligentes se acelera notablemente.",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+      "date": "16 Dic 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "Meta está experimentando dificultades logísticas y energéticas para cumplir sus propios objetivos en la construcción de nuevos centros de datos. La expansión masiva requerida para modelos de IA enfrenta retos operativos reales.",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
     },
     {
       "id": "n10",
-      "title": "El impulso de Meta hacia nuevos centros de datos enfrenta un inicio difícil",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "date": "16 de diciembre de 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "Meta está encontrando serios obstáculos para cumplir con sus ambiciosas metas de expansión e infraestructura en sus nuevos centros de datos dedicados a la IA. Los desafíos energéticos y logísticos amenazan con retrasar sus planes de escalado a corto plazo.",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
+      "title": "Los datos confirman que los bots automatizados han tomado el control de gran parte de internet",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "16 Dic 2026",
+      "category": "Seguridad",
+      "summary": "Nuevas estadísticas demuestran que el tráfico automatizado no humano supera significativamente al de los usuarios reales en la web. Este fenómeno plantea nuevos retos para la ciberseguridad, la autenticidad digital y la monetización online.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     }
   ],
   "projects": [
     {
       "id": "p1",
-      "title": "Monitor de Tráfico de Red con Detección de Bots",
-      "stack": "Ciberseguridad",
+      "title": "Monitor de Hardware y Consumo Energético para Servidores Locales",
+      "stack": "Hardware & IoT",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Construye un script en Python que analiza registros de red para identificar patrones anómalos de tráfico automatizado.",
-      "howTo": "El sistema captura paquetes o logs de acceso web, analiza la frecuencia y los headers HTTP mediante reglas heurísticas y alerta al administrador cuando detecta comportamiento masivo de bots.",
+      "summary": "Construye un sistema económico para vigilar el consumo eléctrico de tus nodos y prevenir cuellos de botella de energía.",
+      "howTo": "Conecta sensores de corriente no invasivos a un microcontrolador ESP32 conectado vía MQTT a un panel de control local en Home Assistant o Node-RED para visualizar métricas en tiempo real.",
       "needs": [
-        "Python 3.10+",
-        "Librería Scapy o Pandas",
-        "Acceso a logs de servidor"
+        "ESP32",
+        "Sensor de corriente SCT-013",
+        "Pantalla OLED pequeña"
       ],
       "skills": [
-        "Análisis de redes",
-        "Python avanzado",
-        "Detección de anomalías"
+        "MicroPython / C++ básico",
+        "Protocolo MQTT",
+        "Redes locales"
       ],
       "tags": [
-        "seguridad",
-        "bots",
-        "python"
+        "hardware",
+        "monitoreo",
+        "energía"
       ],
       "steps": [
-        "Configurar la lectura de logs en tiempo real.",
-        "Implementar filtros basados en firmas de bots conocidos.",
-        "Crear un panel de alertas por correo o webhook."
+        "Configurar el firmware del ESP32 para leer la entrada analógica del sensor.",
+        "Programar el envío de paquetes de datos mediante MQTT al broker local.",
+        "Diseñar un panel visual en Home Assistant para alertar sobre picos de consumo."
       ]
     },
     {
       "id": "p2",
-      "title": "Asistente de Voz Local Estilo Smart Glasses",
+      "title": "Clasificador Local de Contenido Visual y Detección de Bots en Imágenes",
       "stack": "Visión & Audio",
-      "difficulty": "Intermedio",
-      "duration": "1 fin de semana",
-      "summary": "Crea un prototipo de interfaz de voz simulando unas gafas inteligentes con transcripción y respuesta hablada local.",
-      "howTo": "Utiliza un micrófono conectado a una Raspberry Pi o PC, procesa el audio con un modelo de STT (Speech-to-Text) de código abierto, genera una respuesta inteligente y devuélvela sintetizada mediante TTS.",
+      "difficulty": "Accesible",
+      "duration": "3 horas",
+      "summary": "Implementa un script ligero en Python para analizar capturas de pantalla y detectar patrones típicos de perfiles automatizados.",
+      "howTo": "Utiliza un modelo multimodal ligero embebido localmente con la librería transformers para examinar lotes de imágenes y categorizarlas según anomalías visuales.",
       "needs": [
-        "Micrófono USB",
-        "Modelo Whisper",
-        "Python y biblioteca TTS"
+        "Python 3.10+",
+        "Librería Hugging Face Transformers",
+        "Entorno con GPU o CPU optimizada"
       ],
       "skills": [
-        "Procesamiento de audio",
-        "APIs de IA",
-        "Hardware básico"
+        "Python básico",
+        "Manejo de datasets locales",
+        "Inferencia de modelos"
       ],
       "tags": [
-        "voz",
-        "hardware",
-        "asistente"
+        "visión",
+        "ia local",
+        "python"
       ],
       "steps": [
-        "Grabar audio mediante eventos de activación por voz.",
-        "Enviar el audio a un motor local de transcripción.",
-        "Reproducir la respuesta generada por el modelo de lenguaje."
+        "Instalar las dependencias necesarias en un entorno virtual limpio.",
+        "Cargar el modelo preentrenado de análisis visual.",
+        "Ejecutar el script sobre una carpeta de imágenes de prueba y exportar un reporte CSV."
       ]
     },
     {
       "id": "p3",
-      "title": "Agente de Automatización de Tareas Diarias",
-      "stack": "Agentes & Dev",
-      "difficulty": "Accesible",
-      "duration": "3 horas",
-      "summary": "Desarrolla un agente autónomo básico capaz de anticiparse a tus recordatorios y organizar tu bandeja de entrada.",
-      "howTo": "Mediante un script conectas un modelo de lenguaje con tu calendario y correo electrónico para resumir prioridades y proponer reuniones automáticamente según tus hábitos.",
+      "title": "Auditor de Vulnerabilidades y Alertas Tempranas para Windows",
+      "stack": "Ciberseguridad",
+      "difficulty": "Intermedio",
+      "duration": "1 fin de semana",
+      "summary": "Crea una herramienta automatizada que escanee actualizaciones pendientes y parches críticos de seguridad en sistemas locales.",
+      "howTo": "Desarrolla un script de PowerShell combinado con una interfaz en Python que consulte bases de datos de vulnerabilidades y alerte mediante notificaciones de escritorio si falta un parche crítico.",
       "needs": [
-        "Acceso a API de OpenAI o Gemini",
+        "Windows 10/11",
         "Python",
-        "Credenciales de calendario"
+        "Acceso a API de seguridad pública"
       ],
       "skills": [
-        "Prompt engineering",
-        "Consumo de APIs",
-        "Automatización"
+        "PowerShell",
+        "Automatización de scripts",
+        "Conceptos de CVE"
       ],
       "tags": [
-        "agentes",
-        "productividad",
-        "python"
+        "ciberseguridad",
+        "windows",
+        "auditoría"
       ],
       "steps": [
-        "Autenticarse en las APIs de correo y calendario.",
-        "Diseñar un prompt estructurado para que el modelo evalúe urgencias.",
-        "Programar la ejecución automática diaria."
+        "Escribir la rutina en PowerShell para extraer la lista de actualizaciones instaladas.",
+        "Conectar el script con un analizador en Python para contrastar con vulnerabilidades recientes.",
+        "Configurar un webhook para enviar avisos de riesgo al canal de mensajería del equipo."
       ]
     },
     {
       "id": "p4",
-      "title": "Panel de Control de Hardware y Consumo Energético",
-      "stack": "Hardware & IoT",
+      "title": "Agente Autónomo Simplificado para Gestión de Tareas Diarias",
+      "stack": "Agentes & Dev",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Monitorea el consumo eléctrico y térmico de servidores locales simulando las métricas de un centro de datos.",
-      "howTo": "Conecta sensores de energía o utiliza telemetría del sistema operativo para volcar métricas en una base de datos temporal y visualizarlas en un panel interactivo.",
+      "summary": "Construye un asistente minimalista basado en llamadas a herramientas para organizar tu calendario y notas sin complicaciones.",
+      "howTo": "Utiliza un framework ligero de agentes conectado a un LLM local o API, limitando sus capacidades a un conjunto estricto de funciones predefinidas para evitar bucles o errores de ejecución.",
       "needs": [
-        "Docker",
-        "Prometheus",
-        "Grafana"
+        "Python",
+        "LangChain o CrewAI básico",
+        "Clave de API o modelo local Ollama"
       ],
       "skills": [
-        "Monitoreo de sistemas",
-        "Contenedores",
-        "Visualización de datos"
+        "Programación orientada a objetos",
+        "Manejo de APIs",
+        "Prompt engineering"
       ],
       "tags": [
-        "iot",
-        "hardware",
-        "infraestructura"
+        "agentes",
+        "automatización",
+        "desarrollo"
       ],
       "steps": [
-        "Instalar y configurar Prometheus para recolectar métricas.",
-        "Conectar Grafana para diseñar gráficas de rendimiento.",
-        "Establecer umbrales de alerta por sobrecalentamiento."
+        "Definir las herramientas (tools) permitidas para el agente, como leer y escribir archivos markdown.",
+        "Configurar el bucle de razonamiento del modelo de lenguaje.",
+        "Probar el comportamiento del agente con peticiones de planificación de tareas cotidianas."
       ]
     },
     {
       "id": "p5",
-      "title": "Filtro de Privacidad para Imágenes con Opción de Desactivación",
-      "stack": "Ciberseguridad",
+      "title": "Automatizador de Resúmenes de Artículos y Finanzas Personales",
+      "stack": "Automatización",
       "difficulty": "Accesible",
       "duration": "3 horas",
-      "summary": "Crea una aplicación web ligera que elimina metadatos sensibles de las fotos y permite alternar el procesamiento con IA.",
-      "howTo": "Una interfaz web simple construida con Streamlit recibe imágenes, limpia los datos EXIF y ofrece un interruptor para aplicar o bloquear mejoras de IA generativa antes de guardarlas.",
+      "summary": "Diseña un flujo automatizado que recoja noticias de tecnología y finanzas, las procese y te envíe un resumen matutino.",
+      "howTo": "Configura un flujo conectando un lector de feeds RSS con una API de IA para condensar los puntos clave y enviarlos de forma automática a tu correo o aplicación de notas.",
       "needs": [
-        "Python",
-        "Streamlit",
-        "Librería Pillow"
+        "Cuenta de Make.com o n8n",
+        "Feed RSS de fuentes de noticias",
+        "Acceso a un modelo de texto"
       ],
       "skills": [
-        "Desarrollo web básico",
-        "Manejo de imágenes",
-        "Privacidad de datos"
+        "Uso de plataformas No-Code",
+        "Parsing de RSS",
+        "Diseño de prompts"
       ],
       "tags": [
-        "privacidad",
-        "web",
-        "fotografía"
+        "automatización",
+        "productividad",
+        "rss"
       ],
       "steps": [
-        "Crear la interfaz gráfica con Streamlit.",
-        "Implementar la función de extracción y borrado de metadatos EXIF.",
-        "Añadir el botón selector de procesamiento de IA."
+        "Crear el nodo disparador (Trigger) basado en la llegada de nuevos elementos al feed RSS.",
+        "Añadir un bloque de transformación de texto utilizando IA para extraer los tres datos más importantes.",
+        "Conectar el resultado final con un nodo de envío de correo electrónico."
       ]
     }
   ],
   "tools": [
     {
       "id": "t1",
-      "title": "Automatización Segura de Respuestas y Correos",
-      "category": "Automatización",
-      "badge": "Productividad Diaria",
-      "whatItDoes": "Clasifica correos electrónicos entrantes según su nivel de urgencia y redacta borradores automáticos basados en directrices personalizadas.",
-      "stackFlow": "Filtro IMAP → Modelo de Lenguaje Local → Borrador en Cliente de Correo",
-      "tip": "Revisa siempre los borradores automáticos antes de enviarlos para evitar malentendidos."
+      "title": "Sincronizador Inteligente de Finanzas y Notas",
+      "category": "Productividad",
+      "badge": "Finanzas & IA",
+      "whatItDoes": "Extrae automáticamente datos clave de aplicaciones financieras y los organiza en tableros limpios dentro de tus notas personales.",
+      "stackFlow": "App de Finanzas iOS → n8n Webhook → Obsidian",
+      "tip": "Programa ejecuciones nocturnas para mantener tus registros financieros actualizados sin esfuerzo manual."
     },
     {
       "id": "t2",
-      "title": "Entorno Local de Modelos de Lenguaje",
+      "title": "Entorno Local Privado con Modelos de Lenguaje Embebidos",
       "category": "IA Local",
       "badge": "Privacidad Total",
-      "whatItDoes": "Ejecuta modelos avanzados directamente en tu hardware local sin enviar datos sensibles a servidores externos.",
-      "stackFlow": "Ollama → Interface Web Open WebUI → Entorno de Pruebas Local",
-      "tip": "Asegúrate de contar con suficiente memoria VRAM en tu tarjeta gráfica para obtener respuestas fluidas."
+      "whatItDoes": "Permite ejecutar modelos de IA avanzados directamente en tu hardware local sin enviar datos sensibles a servidores externos.",
+      "stackFlow": "Ollama → AnythingLLM → Interfaz Local",
+      "tip": "Utiliza modelos cuantizados de 8 bits para obtener respuestas rápidas consumiendo menos memoria RAM."
     },
     {
       "id": "t3",
-      "title": "Optimizador de Flujo de Trabajo para Desarrolladores",
-      "category": "Dev & Código",
-      "badge": "Eficiencia de Código",
-      "whatItDoes": "Analiza tu repositorio de código en busca de vulnerabilidades conocidas y sugiere parches de seguridad automatizados.",
-      "stackFlow": "Git Hook → Herramienta de Análisis Estático → Alerta en IDE",
-      "tip": "Integra el análisis directamente en tus commits para detectar fallos antes de subir código al repositorio principal."
+      "title": "Automatizador de Respuestas a Alertas de Seguridad",
+      "category": "Automatización",
+      "badge": "Respuesta Rápida",
+      "whatItDoes": "Detecta avisos de vulnerabilidades en tus sistemas y genera borradores de correos o reportes técnicos automáticos.",
+      "stackFlow": "RSS de Ciberseguridad → Make.com → Notion",
+      "tip": "Filtra las alertas por nivel de gravedad crítico para no saturar tu bandeja de entrada con avisos menores."
     },
     {
       "id": "t4",
-      "title": "Panel de Control de Sensores e Infraestructura IoT",
-      "category": "Hardware & IoT",
-      "badge": "Monitoreo en Vivo",
-      "whatItDoes": "Centraliza el estado de servidores, temperatura y consumo energético en una interfaz visual unificada con alertas en tiempo real.",
-      "stackFlow": "Sensores / Agentes SNMP → Node-RED → Panel Grafana",
-      "tip": "Configura notificaciones silenciosas para advertencias menores y llamadas para fallos críticos de hardware."
+      "title": "Generador de Entornos de Pruebas Seguros para Scripts",
+      "category": "Dev & Código",
+      "badge": "Desarrollo Seguro",
+      "whatItDoes": "Crea contenedores aislados de forma instantánea para probar scripts de automatización antes de desplegarlos en producción.",
+      "stackFlow": "Docker CLI → Contenedor Python Ligero → Terminal Local",
+      "tip": "Usa archivos docker-compose predefinidos para levantar entornos idénticos en segundos."
     },
     {
       "id": "t5",
-      "title": "Gestor de Notas y Resúmenes Inteligentes",
-      "category": "Productividad",
-      "badge": "Organización Ágil",
-      "whatItDoes": "Convierte transcripciones de reuniones largas en viñetas estructuradas con tareas pendientes asignadas automáticamente.",
-      "stackFlow": "Grabación de Audio → Transcriptor Whisper → Resumen Estructurado en Notion",
-      "tip": "Etiqueta los temas clave en la grabación para que el resumen final sea mucho más preciso."
+      "title": "Centro de Monitoreo de Red y Sensores IoT Caseros",
+      "category": "Hardware & IoT",
+      "badge": "Control Doméstico",
+      "whatItDoes": "Agrupa métricas de dispositivos inteligentes y consumo eléctrico en una sola interfaz visual accesible desde cualquier pantalla.",
+      "stackFlow": "ESP32 + Sensores → Mosquitto MQTT → Home Assistant",
+      "tip": "Configura alertas visuales con códigos de colores simples para identificar anomalías de energía de un vistazo."
     }
   ]
 }
