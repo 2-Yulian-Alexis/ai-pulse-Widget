@@ -11,7 +11,8 @@ RSS_FEEDS = [
     ("MIT Technology Review", "https://www.technologyreview.com/feed/"),
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab"),
     ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
-    ("Wired AI", "https://www.wired.com/feed/tag/ai/latest/rss"),
+    ("Hugging Face Blog", "https://huggingface.co/blog/feed.xml"),
+    ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/"),
     ("NVIDIA Blog", "https://blogs.nvidia.com/feed/"),
 ]
 
