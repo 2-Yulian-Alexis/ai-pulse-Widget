@@ -1,299 +1,299 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "news": [
     {
       "id": "n1",
-      "title": "Google lanza la nueva aplicación de Google Finance para iOS con datos de mercado en tiempo real",
+      "title": "Google resume los avances de investigación para la era de los agentes en 2026",
       "source": "Google AI Blog",
       "domain": "blog.google",
-      "date": "17 Dic 2026",
-      "category": "Modelos",
-      "summary": "Google ha publicado una aplicación dedicada para iOS que ofrece información bursátil en directo y análisis instantáneos. Esta herramienta busca facilitar el seguimiento financiero diario directamente desde dispositivos móviles.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      "date": "18 de diciembre de 2026",
+      "category": "Agentes & MCP",
+      "summary": "Google ha publicado su revisión anual destacando los mayores avances tecnológicos en sistemas autónomos e inteligencia artificial agéntica durante 2026. Este hito marca un cambio hacia herramientas más proactivas y capaces de operar sin supervisión constante. La investigación sienta las bases para la adopción masiva de flujos de trabajo autónomos en múltiples industrias.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
       "id": "n2",
-      "title": "Anthropic busca la ayuda de la comunidad científica para resolver problemas biológicos complejos",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "date": "17 Dic 2026",
-      "category": "Modelos",
-      "summary": "La empresa de IA ha lanzado una iniciativa para colaborar estrechamente con científicos de la biología. El objetivo es aplicar sus modelos avanzados al avance de la investigación en ciencias de la vida.",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-    },
-    {
-      "id": "n3",
-      "title": "Google presenta EmbeddingGemma para potenciar la investigación biomédica",
+      "title": "Google presenta EmbeddingGemma optimizado para la biomedicina",
       "source": "Google AI Blog",
       "domain": "blog.google",
-      "date": "16 Dic 2026",
+      "date": "17 de diciembre de 2026",
       "category": "Modelos",
-      "summary": "Google introduce un nuevo modelo especializado en biomedicina dentro de su familia de tecnologías abiertas. Facilita el procesamiento avanzado de textos y datos médicos para acelerar descubrimientos.",
+      "summary": "Se ha introducido EmbeddingGemma para potenciar la investigación biomédica mediante representaciones vectoriales avanzadas. Este modelo especializado facilita el procesamiento de literatura médica compleja y datos clínicos a gran escala. Su lanzamiento busca acelerar descubrimientos científicos y diagnósticos más precisos utilizando código abierto.",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
+      "id": "n3",
+      "title": "Llega Gemini Titanium para reforzar la defensa cibernética de frontera",
+      "source": "Google AI Blog",
+      "domain": "blog.google",
+      "date": "16 de diciembre de 2026",
+      "category": "Seguridad",
+      "summary": "Google ha lanzado Gemini Titanium, un modelo diseñado específicamente para anticipar y neutralizar amenazas informáticas complejas a nivel estatal y empresarial. La herramienta automatiza la detección de vulnerabilidades críticas en infraestructuras digitales masivas. Esto representa un salto significativo en la protección frente a ataques de ciberseguridad avanzados.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
       "id": "n4",
-      "title": "OpenAI considera que los agentes de IA deben volverse más simples para su adopción masiva",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "17 Dic 2026",
-      "category": "Agentes & MCP",
-      "summary": "En una entrevista reciente, directivos de OpenAI señalaron la necesidad de simplificar la interacción y el diseño de los agentes autónomos. Esto reducirá la fricción del usuario al ejecutar tareas complejas en la web.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+      "title": "El auge de los centros de datos genera un impacto alarmante en las emisiones de metano",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "18 de diciembre de 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "Una nueva investigación revela que la demanda energética desmedida de los centros de datos está impulsando fugas y emisiones masivas de metano vinculadas a la generación eléctrica. Este coste oculto complica los objetivos de descarbonización de las principales tecnológicas del mundo. El análisis urge a replantear la sostenibilidad de la infraestructura de IA.",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
       "id": "n5",
-      "title": "La incertidumbre legal sobre la responsabilidad financiera de los agentes de IA preocupa a la industria",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "17 Dic 2026",
-      "category": "Agentes & MCP",
-      "summary": "A medida que los asistentes autónomos gestionan compras y transacciones bancarias, surgen vacíos legales sobre quién asume la culpa ante un error financiero. Expertos en derecho exigen normativas claras antes de una adopción masiva.",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      "title": "Una nueva era de ataques de skimming más furtivos amenaza el comercio electrónico",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "18 de diciembre de 2026",
+      "category": "Seguridad",
+      "summary": "Expertos en seguridad advierten sobre el resurgimiento y evolución de ataques de robo de tarjetas en tiendas online mediante scripts maliciosos altamente sofisticados. Estas nuevas técnicas evitan los métodos tradicionales de detección en navegadores y pasarelas de pago. Los minoristas se enfrentan a un desafío crítico para proteger los datos de sus clientes durante las compras.",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
     },
     {
       "id": "n6",
-      "title": "Una de las vulnerabilidades más críticas de Windows continúa bajo ataques masivos",
+      "title": "La controvertida explotación continua de una vulnerabilidad crítica en Windows",
       "source": "Ars Technica",
       "domain": "arstechnica.com",
-      "date": "14 Dic 2026",
+      "date": "14 de diciembre de 2026",
       "category": "Seguridad",
-      "summary": "Múltiples actores maliciosos están explotando activamente un fallo de seguridad histórico en los sistemas operativos Windows. Los administradores de sistemas se enfrentan a una presión constante para aplicar parches de urgencia.",
+      "summary": "Cibercriminales continúan explotando masivamente uno de los fallos de seguridad más graves jamás descubiertos en el sistema operativo Windows. A pesar de los parches disponibles, numerosos equipos siguen sin actualizarse, convirtiéndose en blancos fáciles. La situación mantiene en alerta máxima a los administradores de sistemas a nivel global.",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
     },
     {
       "id": "n7",
-      "title": "Defensa cibernética avanzada: Google presenta Gemini Titanium",
-      "source": "Google AI Blog",
-      "domain": "blog.google",
-      "date": "16 Dic 2026",
-      "category": "Seguridad",
-      "summary": "Google ha revelado avances en ciberdefensa impulsados por su nueva tecnología Gemini Titanium. La herramienta está diseñada para anticipar y neutralizar amenazas informáticas a escala de infraestructura de vanguardia.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "title": "El año en que la IA mejoró notablemente, pero la reacción en contra se intensificó",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "19 de diciembre de 2026",
+      "category": "Modelos",
+      "summary": "Un análisis exhaustivo repasa cómo 2026 consolidó capacidades sobrehumanas en los modelos generativos al tiempo que crecía el rechazo social, ético y legal. Las tensiones entre la propiedad intelectual, el impacto ambiental y el desarrollo acelerado marcaron la agenda pública. Este doble pulso define el estado actual de la industria tecnológica.",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
       "id": "n8",
-      "title": "El dominio de China sobre los metales de tierras raras genera preocupación global",
-      "source": "MIT Technology Review",
-      "domain": "technologyreview.com",
-      "date": "17 Dic 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "Un análisis profundo de MIT Technology Review examina la dependencia tecnológica internacional respecto a la cadena de suministro de tierras raras de China. Esto afecta directamente la producción de hardware e infraestructura avanzada.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+      "title": "OpenAI integra el control por voz Skydive de ChatGPT en Windows",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "19 de diciembre de 2026",
+      "category": "Agentes & MCP",
+      "summary": "Los usuarios de ordenadores con Windows ya pueden interactuar mediante la avanzada función de voz Skydive con ChatGPT de forma nativa. Esta integración elimina intermediarios y permite ejecutar acciones complejas mediante comandos hablados fluidos. Representa un gran paso hacia interfaces de escritorio verdaderamente conversacionales.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
       "id": "n9",
-      "title": "Los ambiciosos planes de centros de datos de Meta encuentran obstáculos iniciales",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "date": "16 Dic 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "Meta está experimentando dificultades logísticas y energéticas para cumplir sus propios objetivos en la construcción de nuevos centros de datos. La expansión masiva requerida para modelos de IA enfrenta retos operativos reales.",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
+      "title": "La FTC y el DOJ someten las 'reverse acquihires' a una estricta revisión antimonopolio",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "19 de diciembre de 2026",
+      "category": "Modelos",
+      "summary": "Las autoridades antimonopolio de Estados Unidos han decidido regular las adquisiciones inversas de talento y tecnología utilizadas por gigantes tecnológicos. El objetivo es frenar tácticas de consolidación encubierta que eluden los controles tradicionales de competencia. Esta medida impactará directamente en cómo las grandes empresas absorben startups de IA.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
       "id": "n10",
-      "title": "Los datos confirman que los bots automatizados han tomado el control de gran parte de internet",
-      "source": "MIT Technology Review",
-      "domain": "technologyreview.com",
-      "date": "16 Dic 2026",
-      "category": "Seguridad",
-      "summary": "Nuevas estadísticas demuestran que el tráfico automatizado no humano supera significativamente al de los usuarios reales en la web. Este fenómeno plantea nuevos retos para la ciberseguridad, la autenticidad digital y la monetización online.",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      "title": "Hugging Face integra segmentación y apuntado sin texto para Molmo 3 con vLLM",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "date": "17 de diciembre de 2026",
+      "category": "Modelos",
+      "summary": "Hugging Face ha anunciado la compatibilidad de Molmo 3 con vLLM, incorporando capacidades avanzadas de segmentación visual y señalamiento espacial. Esto optimiza drásticamente el rendimiento de inferencia en modelos multimodales de código abierto. La mejora permite aplicaciones de visión por computador más rápidas y precisas para desarrolladores.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     }
   ],
   "projects": [
     {
       "id": "p1",
-      "title": "Monitor de Hardware y Consumo Energético para Servidores Locales",
+      "title": "Monitor de Eficiencia Energética y Metano en Centros de Datos",
       "stack": "Hardware & IoT",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Construye un sistema económico para vigilar el consumo eléctrico de tus nodos y prevenir cuellos de botella de energía.",
-      "howTo": "Conecta sensores de corriente no invasivos a un microcontrolador ESP32 conectado vía MQTT a un panel de control local en Home Assistant o Node-RED para visualizar métricas en tiempo real.",
+      "summary": "Construye un sistema IoT para medir el consumo eléctrico y estimar la huella ambiental asociada a servidores locales.",
+      "howTo": "Se conecta un medidor inteligente al rack de servidores para capturar métricas de vatios consumidos y se procesan con un script de Python para calcular estimaciones de emisiones basadas en la red eléctrica local.",
       "needs": [
         "ESP32",
-        "Sensor de corriente SCT-013",
-        "Pantalla OLED pequeña"
+        "Sensor PZEM-004T",
+        "Raspberry Pi"
       ],
       "skills": [
-        "MicroPython / C++ básico",
-        "Protocolo MQTT",
-        "Redes locales"
+        "Python",
+        "MQTT",
+        "IoT Hardware"
       ],
       "tags": [
-        "hardware",
-        "monitoreo",
-        "energía"
+        "sostenibilidad",
+        "iot",
+        "energia"
       ],
       "steps": [
-        "Configurar el firmware del ESP32 para leer la entrada analógica del sensor.",
-        "Programar el envío de paquetes de datos mediante MQTT al broker local.",
-        "Diseñar un panel visual en Home Assistant para alertar sobre picos de consumo."
+        "Configurar el sensor PZEM-004T al ESP32 para leer voltaje y corriente.",
+        "Programar el microcontrolador para enviar datos vía MQTT a un servidor local.",
+        "Desplegar un panel en Grafana para visualizar el consumo en tiempo real."
       ]
     },
     {
       "id": "p2",
-      "title": "Clasificador Local de Contenido Visual y Detección de Bots en Imágenes",
+      "title": "Asistente de Visión Computarizada Multimodal con Molmo 3 y vLLM",
       "stack": "Visión & Audio",
-      "difficulty": "Accesible",
-      "duration": "3 horas",
-      "summary": "Implementa un script ligero en Python para analizar capturas de pantalla y detectar patrones típicos de perfiles automatizados.",
-      "howTo": "Utiliza un modelo multimodal ligero embebido localmente con la librería transformers para examinar lotes de imágenes y categorizarlas según anomalías visuales.",
+      "difficulty": "Intermedio",
+      "duration": "4 horas",
+      "summary": "Implementa un pipeline local para segmentar y analizar imágenes y vídeos utilizando los últimos avances en modelos abiertos.",
+      "howTo": "Se configura un servidor vLLM optimizado para ejecutar Molmo 3, permitiendo que una aplicación web capture fotogramas y devuelva análisis espaciales detallados.",
       "needs": [
-        "Python 3.10+",
-        "Librería Hugging Face Transformers",
-        "Entorno con GPU o CPU optimizada"
+        "GPU NVIDIA de gama media",
+        "Docker",
+        "Python 3.11"
       ],
       "skills": [
-        "Python básico",
-        "Manejo de datasets locales",
-        "Inferencia de modelos"
+        "vLLM",
+        "Docker",
+        "FastAPI"
       ],
       "tags": [
-        "visión",
-        "ia local",
-        "python"
+        "vision",
+        "ia",
+        "multimodal"
       ],
       "steps": [
-        "Instalar las dependencias necesarias en un entorno virtual limpio.",
-        "Cargar el modelo preentrenado de análisis visual.",
-        "Ejecutar el script sobre una carpeta de imágenes de prueba y exportar un reporte CSV."
+        "Desplegar el contenedor de vLLM con soporte para Molmo 3.",
+        "Crear una API ligera en FastAPI que reciba peticiones de imagen.",
+        "Procesar la respuesta JSON espacial para renderizar capas visuales en el cliente."
       ]
     },
     {
       "id": "p3",
-      "title": "Auditor de Vulnerabilidades y Alertas Tempranas para Windows",
+      "title": "Escáner Automatizado de Fugas de Datos y Skimming en E-commerce",
       "stack": "Ciberseguridad",
-      "difficulty": "Intermedio",
-      "duration": "1 fin de semana",
-      "summary": "Crea una herramienta automatizada que escanee actualizaciones pendientes y parches críticos de seguridad en sistemas locales.",
-      "howTo": "Desarrolla un script de PowerShell combinado con una interfaz en Python que consulte bases de datos de vulnerabilidades y alerte mediante notificaciones de escritorio si falta un parche crítico.",
+      "difficulty": "Accesible",
+      "duration": "3 horas",
+      "summary": "Desarrolla una herramienta de auditoría para detectar scripts maliciosos de robo de tarjetas en sitios web de comercio electrónico.",
+      "howTo": "Un script automatizado analiza el DOM y las peticiones de red de una tienda online en busca de patrones de código de skimming conocidos.",
       "needs": [
-        "Windows 10/11",
-        "Python",
-        "Acceso a API de seguridad pública"
+        "Node.js",
+        "Puppeteer",
+        "Lista de dominios sospechosos"
       ],
       "skills": [
-        "PowerShell",
-        "Automatización de scripts",
-        "Conceptos de CVE"
+        "JavaScript",
+        "Web Scraping",
+        "Seguridad Web"
       ],
       "tags": [
         "ciberseguridad",
-        "windows",
-        "auditoría"
+        "auditoria",
+        "web"
       ],
       "steps": [
-        "Escribir la rutina en PowerShell para extraer la lista de actualizaciones instaladas.",
-        "Conectar el script con un analizador en Python para contrastar con vulnerabilidades recientes.",
-        "Configurar un webhook para enviar avisos de riesgo al canal de mensajería del equipo."
+        "Configurar Puppeteer para simular la navegación de un usuario en el sitio web objetivo.",
+        "Interceptar y registrar todos los scripts externos cargados durante la sesión.",
+        "Analizar las firmas de código en busca de exfiltración de datos hacia dominios no reconocidos."
       ]
     },
     {
       "id": "p4",
-      "title": "Agente Autónomo Simplificado para Gestión de Tareas Diarias",
+      "title": "Agente de Escritorio Autónomo Controlado por Voz con API de Audio",
       "stack": "Agentes & Dev",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Construye un asistente minimalista basado en llamadas a herramientas para organizar tu calendario y notas sin complicaciones.",
-      "howTo": "Utiliza un framework ligero de agentes conectado a un LLM local o API, limitando sus capacidades a un conjunto estricto de funciones predefinidas para evitar bucles o errores de ejecución.",
+      "summary": "Crea un asistente personal de escritorio capaz de ejecutar tareas cotidianas en tu sistema operativo mediante comandos de voz.",
+      "howTo": "Se integra un modelo de reconocimiento de voz y ejecución de herramientas locales para traducir órdenes habladas en acciones del sistema de archivos o navegador.",
       "needs": [
         "Python",
-        "LangChain o CrewAI básico",
-        "Clave de API o modelo local Ollama"
+        "PyAutoGUI",
+        "Modelo de transcripción de voz"
       ],
       "skills": [
-        "Programación orientada a objetos",
-        "Manejo de APIs",
-        "Prompt engineering"
+        "Automatización",
+        "APIs de IA",
+        "Desarrollo de Agentes"
       ],
       "tags": [
         "agentes",
-        "automatización",
-        "desarrollo"
+        "voz",
+        "automatizacion"
       ],
       "steps": [
-        "Definir las herramientas (tools) permitidas para el agente, como leer y escribir archivos markdown.",
-        "Configurar el bucle de razonamiento del modelo de lenguaje.",
-        "Probar el comportamiento del agente con peticiones de planificación de tareas cotidianas."
+        "Capturar el flujo de audio del micrófono en tiempo real.",
+        "Enviar el audio a un servicio de transcripción y parsear la intención con un LLM.",
+        "Ejecutar el script correspondiente en el sistema operativo mediante bibliotecas de control."
       ]
     },
     {
       "id": "p5",
-      "title": "Automatizador de Resúmenes de Artículos y Finanzas Personales",
+      "title": "Optimizador Local de Prompts Médicos con EmbeddingGemma",
       "stack": "Automatización",
       "difficulty": "Accesible",
-      "duration": "3 horas",
-      "summary": "Diseña un flujo automatizado que recoja noticias de tecnología y finanzas, las procese y te envíe un resumen matutino.",
-      "howTo": "Configura un flujo conectando un lector de feeds RSS con una API de IA para condensar los puntos clave y enviarlos de forma automática a tu correo o aplicación de notas.",
+      "duration": "4 horas",
+      "summary": "Diseña un sistema de búsqueda semántica especializada en literatura médica utilizando incrustaciones vectoriales optimizadas.",
+      "howTo": "Se indexan documentos biomédicos en una base de datos vectorial utilizando el modelo EmbeddingGemma para permitir consultas precisas y rápidas.",
       "needs": [
-        "Cuenta de Make.com o n8n",
-        "Feed RSS de fuentes de noticias",
-        "Acceso a un modelo de texto"
+        "Python",
+        "ChromaDB",
+        "Transformers"
       ],
       "skills": [
-        "Uso de plataformas No-Code",
-        "Parsing de RSS",
-        "Diseño de prompts"
+        "RAG",
+        "Embeddings",
+        "Procesamiento de Texto"
       ],
       "tags": [
-        "automatización",
-        "productividad",
-        "rss"
+        "salud",
+        "embeddings",
+        "rag"
       ],
       "steps": [
-        "Crear el nodo disparador (Trigger) basado en la llegada de nuevos elementos al feed RSS.",
-        "Añadir un bloque de transformación de texto utilizando IA para extraer los tres datos más importantes.",
-        "Conectar el resultado final con un nodo de envío de correo electrónico."
+        "Cargar y fragmentar los textos biomédicos de prueba.",
+        "Generar vectores utilizando el modelo EmbeddingGemma e indexarlos en ChromaDB.",
+        "Implementar una interfaz de consulta por consola para recuperar fragmentos relevantes."
       ]
     }
   ],
   "tools": [
     {
       "id": "t1",
-      "title": "Sincronizador Inteligente de Finanzas y Notas",
-      "category": "Productividad",
-      "badge": "Finanzas & IA",
-      "whatItDoes": "Extrae automáticamente datos clave de aplicaciones financieras y los organiza en tableros limpios dentro de tus notas personales.",
-      "stackFlow": "App de Finanzas iOS → n8n Webhook → Obsidian",
-      "tip": "Programa ejecuciones nocturnas para mantener tus registros financieros actualizados sin esfuerzo manual."
+      "title": "Flujo de Auditoría Web Automática",
+      "category": "Automatización",
+      "badge": "Seguridad Proactiva",
+      "whatItDoes": "Automatiza la revisión semanal de vulnerabilidades y scripts de terceros en tiendas online para prevenir ataques de skimming.",
+      "stackFlow": "Puppeteer → GitHub Actions → Alerta en Slack",
+      "tip": "Programa la ejecución semanal para detectar cambios no autorizados en el código fuente de tu pasarela de pagos."
     },
     {
       "id": "t2",
-      "title": "Entorno Local Privado con Modelos de Lenguaje Embebidos",
+      "title": "Entorno Local Multimodal Rápido",
       "category": "IA Local",
-      "badge": "Privacidad Total",
-      "whatItDoes": "Permite ejecutar modelos de IA avanzados directamente en tu hardware local sin enviar datos sensibles a servidores externos.",
-      "stackFlow": "Ollama → AnythingLLM → Interfaz Local",
-      "tip": "Utiliza modelos cuantizados de 8 bits para obtener respuestas rápidas consumiendo menos memoria RAM."
+      "badge": "Alto Rendimiento",
+      "whatItDoes": "Permite ejecutar modelos de visión y lenguaje avanzados de código abierto directamente en hardware local con mínima latencia.",
+      "stackFlow": "vLLM → Ollama → Interfaz Web Local",
+      "tip": "Asegúrate de ajustar los parámetros de cuantización para aprovechar al máximo la memoria VRAM de tu tarjeta gráfica."
     },
     {
       "id": "t3",
-      "title": "Automatizador de Respuestas a Alertas de Seguridad",
-      "category": "Automatización",
-      "badge": "Respuesta Rápida",
-      "whatItDoes": "Detecta avisos de vulnerabilidades en tus sistemas y genera borradores de correos o reportes técnicos automáticos.",
-      "stackFlow": "RSS de Ciberseguridad → Make.com → Notion",
-      "tip": "Filtra las alertas por nivel de gravedad crítico para no saturar tu bandeja de entrada con avisos menores."
+      "title": "Gestor de Asistentes de Escritorio por Voz",
+      "category": "Productividad",
+      "badge": "Manos Libres",
+      "whatItDoes": "Convierte la voz en comandos ejecutables dentro del sistema operativo para agilizar tareas repetitivas de oficina.",
+      "stackFlow": "Micrófono USB → Transcriptor Local → PyAutoGUI",
+      "tip": "Define palabras clave estrictas para evitar que comandos accidentales ejecuten acciones no deseadas en tu ordenador."
     },
     {
       "id": "t4",
-      "title": "Generador de Entornos de Pruebas Seguros para Scripts",
+      "title": "Pipeline de Embeddings para Ciencia de Datos",
       "category": "Dev & Código",
-      "badge": "Desarrollo Seguro",
-      "whatItDoes": "Crea contenedores aislados de forma instantánea para probar scripts de automatización antes de desplegarlos en producción.",
-      "stackFlow": "Docker CLI → Contenedor Python Ligero → Terminal Local",
-      "tip": "Usa archivos docker-compose predefinidos para levantar entornos idénticos en segundos."
+      "badge": "Vectorización",
+      "whatItDoes": "Procesa y vectoriza grandes volúmenes de documentos técnicos y científicos para motores de búsqueda semántica ultraprecisos.",
+      "stackFlow": "Python Script → EmbeddingGemma → ChromaDB",
+      "tip": "Utiliza lotes pequeños al procesar PDFs médicos densos para evitar desbordamientos de memoria en la GPU."
     },
     {
       "id": "t5",
-      "title": "Centro de Monitoreo de Red y Sensores IoT Caseros",
+      "title": "Monitor de Hardware y Consumo Energético",
       "category": "Hardware & IoT",
-      "badge": "Control Doméstico",
-      "whatItDoes": "Agrupa métricas de dispositivos inteligentes y consumo eléctrico en una sola interfaz visual accesible desde cualquier pantalla.",
-      "stackFlow": "ESP32 + Sensores → Mosquitto MQTT → Home Assistant",
-      "tip": "Configura alertas visuales con códigos de colores simples para identificar anomalías de energía de un vistazo."
+      "badge": "Sostenibilidad",
+      "whatItDoes": "Mide en tiempo real la energía consumida por equipos de cómputo y servidores para optimizar costes y huella de carbono.",
+      "stackFlow": "ESP32 con PZEM → MQTT Broker → Dashboard Grafana",
+      "tip": "Calibra el sensor de corriente utilizando un multímetro estándar antes de realizar mediciones de larga duración."
     }
   ]
 }
