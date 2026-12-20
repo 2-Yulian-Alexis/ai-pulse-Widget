@@ -1,299 +1,299 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "news": [
     {
       "id": "n1",
-      "title": "Google resume los avances de investigación para la era de los agentes en 2026",
-      "source": "Google AI Blog",
-      "domain": "blog.google",
-      "date": "18 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "Google ha publicado su revisión anual destacando los mayores avances tecnológicos en sistemas autónomos e inteligencia artificial agéntica durante 2026. Este hito marca un cambio hacia herramientas más proactivas y capaces de operar sin supervisión constante. La investigación sienta las bases para la adopción masiva de flujos de trabajo autónomos en múltiples industrias.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      "title": "OpenAI afirma haber resuelto otro problema del Premio del Milenio en matemáticas",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "20 de diciembre de 2026",
+      "category": "Modelos",
+      "summary": "OpenAI ha anunciado un nuevo avance matemático al supuestamente resolver otro de los prestigiosos problemas del Premio del Milenio. Este logro demuestra la creciente capacidad de razonamiento formal de los modelos de inteligencia artificial avanzados frente a retos teóricos complejos.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
       "id": "n2",
-      "title": "Google presenta EmbeddingGemma optimizado para la biomedicina",
+      "title": "Google presenta EmbeddingGemma para Biomedicina",
       "source": "Google AI Blog",
       "domain": "blog.google",
       "date": "17 de diciembre de 2026",
       "category": "Modelos",
-      "summary": "Se ha introducido EmbeddingGemma para potenciar la investigación biomédica mediante representaciones vectoriales avanzadas. Este modelo especializado facilita el procesamiento de literatura médica compleja y datos clínicos a gran escala. Su lanzamiento busca acelerar descubrimientos científicos y diagnósticos más precisos utilizando código abierto.",
+      "summary": "Google lanzó EmbeddingGemma enfocado en el sector biomédico, facilitando la representación vectorial de textos y datos clínicos complejos. Su llegada busca acelerar la investigación científica y el procesamiento de información médica mediante modelos eficientes y abiertos.",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
       "id": "n3",
-      "title": "Llega Gemini Titanium para reforzar la defensa cibernética de frontera",
+      "title": "Defensa cibernética avanzada con Gemini Titanium",
       "source": "Google AI Blog",
       "domain": "blog.google",
       "date": "16 de diciembre de 2026",
       "category": "Seguridad",
-      "summary": "Google ha lanzado Gemini Titanium, un modelo diseñado específicamente para anticipar y neutralizar amenazas informáticas complejas a nivel estatal y empresarial. La herramienta automatiza la detección de vulnerabilidades críticas en infraestructuras digitales masivas. Esto representa un salto significativo en la protección frente a ataques de ciberseguridad avanzados.",
+      "summary": "Google introdujo Gemini Titanium, una iniciativa y modelo especializado en reforzar la ciberdefensa en la frontera tecnológica. La herramienta está diseñada para anticipar y neutralizar amenazas informáticas a escala masiva.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
       "id": "n4",
-      "title": "El auge de los centros de datos genera un impacto alarmante en las emisiones de metano",
+      "title": "Una nueva era de ataques de skimming más furtivos en tarjetas de pago",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "18 de diciembre de 2026",
+      "category": "Seguridad",
+      "summary": "Expertos en seguridad advierten sobre el resurgimiento y evolución de los ataques de skimming en sitios de comercio electrónico. Estas nuevas tácticas son considerablemente más sigilosas, poniendo en riesgo los datos financieros de los usuarios en línea.",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+    },
+    {
+      "id": "n5",
+      "title": "La impactante matemática del metano en el auge de los centros de datos",
       "source": "MIT Technology Review",
       "domain": "technologyreview.com",
       "date": "18 de diciembre de 2026",
       "category": "Hardware & Ciencia",
-      "summary": "Una nueva investigación revela que la demanda energética desmedida de los centros de datos está impulsando fugas y emisiones masivas de metano vinculadas a la generación eléctrica. Este coste oculto complica los objetivos de descarbonización de las principales tecnológicas del mundo. El análisis urge a replantear la sostenibilidad de la infraestructura de IA.",
+      "summary": "Un análisis reciente revela el costo ambiental oculto detrás del rápido desarrollo de centros de datos para IA, enfocándose en las emisiones de metano asociadas. Este desafío energético pone de relieve la urgencia de buscar alternativas sostenibles para la infraestructura tecnológica.",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
-      "id": "n5",
-      "title": "Una nueva era de ataques de skimming más furtivos amenaza el comercio electrónico",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "date": "18 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Expertos en seguridad advierten sobre el resurgimiento y evolución de ataques de robo de tarjetas en tiendas online mediante scripts maliciosos altamente sofisticados. Estas nuevas técnicas evitan los métodos tradicionales de detección en navegadores y pasarelas de pago. Los minoristas se enfrentan a un desafío crítico para proteger los datos de sus clientes durante las compras.",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
-    },
-    {
       "id": "n6",
-      "title": "La controvertida explotación continua de una vulnerabilidad crítica en Windows",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "date": "14 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Cibercriminales continúan explotando masivamente uno de los fallos de seguridad más graves jamás descubiertos en el sistema operativo Windows. A pesar de los parches disponibles, numerosos equipos siguen sin actualizarse, convirtiéndose en blancos fáciles. La situación mantiene en alerta máxima a los administradores de sistemas a nivel global.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-    },
-    {
-      "id": "n7",
-      "title": "El año en que la IA mejoró notablemente, pero la reacción en contra se intensificó",
+      "title": "El control por voz Skydive de ChatGPT llega a Windows",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "19 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "Un análisis exhaustivo repasa cómo 2026 consolidó capacidades sobrehumanas en los modelos generativos al tiempo que crecía el rechazo social, ético y legal. Las tensiones entre la propiedad intelectual, el impacto ambiental y el desarrollo acelerado marcaron la agenda pública. Este doble pulso define el estado actual de la industria tecnológica.",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-    },
-    {
-      "id": "n8",
-      "title": "OpenAI integra el control por voz Skydive de ChatGPT en Windows",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "19 de diciembre de 2026",
+      "date": "20 de diciembre de 2026",
       "category": "Agentes & MCP",
-      "summary": "Los usuarios de ordenadores con Windows ya pueden interactuar mediante la avanzada función de voz Skydive con ChatGPT de forma nativa. Esta integración elimina intermediarios y permite ejecutar acciones complejas mediante comandos hablados fluidos. Representa un gran paso hacia interfaces de escritorio verdaderamente conversacionales.",
+      "summary": "OpenAI ha expandido las capacidades de su asistente integrando el control por voz Skydive directamente en el sistema operativo Windows. Esto permite a los usuarios interactuar de forma más fluida y natural con la IA sin depender exclusivamente del teclado.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "id": "n9",
-      "title": "La FTC y el DOJ someten las 'reverse acquihires' a una estricta revisión antimonopolio",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "19 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "Las autoridades antimonopolio de Estados Unidos han decidido regular las adquisiciones inversas de talento y tecnología utilizadas por gigantes tecnológicos. El objetivo es frenar tácticas de consolidación encubierta que eluden los controles tradicionales de competencia. Esta medida impactará directamente en cómo las grandes empresas absorben startups de IA.",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "id": "n7",
+      "title": "Los mejores adaptadores Qwen4 para codificación de agentes eficiente",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "date": "18 de diciembre de 2026",
+      "category": "Agentes & MCP",
+      "summary": "Hugging Face destacó el uso de adaptadores LoRA para la familia Qwen4, optimizando el rendimiento en tareas de programación mediante agentes autónomos. Esta técnica reduce drásticamente los recursos computacionales necesarios para mantener altos niveles de razonamiento técnico.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
     },
     {
-      "id": "n10",
-      "title": "Hugging Face integra segmentación y apuntado sin texto para Molmo 3 con vLLM",
+      "id": "n8",
+      "title": "Vulnerabilidad crítica en Windows bajo explotación masiva",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "10 de diciembre de 2026",
+      "category": "Seguridad",
+      "summary": "Una de las fallas de seguridad más graves descubiertas en Windows sigue siendo blanco de múltiples atacantes en una campaña de explotación generalizada. Los administradores de sistemas deben aplicar parches urgentes para mitigar posibles brechas.",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+    },
+    {
+      "id": "n9",
+      "title": "Añadiendo segmentación y apontamiento sin texto para Molmo 3 en vLLM",
       "source": "Hugging Face Blog",
       "domain": "huggingface.co",
       "date": "17 de diciembre de 2026",
       "category": "Modelos",
-      "summary": "Hugging Face ha anunciado la compatibilidad de Molmo 3 con vLLM, incorporando capacidades avanzadas de segmentación visual y señalamiento espacial. Esto optimiza drásticamente el rendimiento de inferencia en modelos multimodales de código abierto. La mejora permite aplicaciones de visión por computador más rápidas y precisas para desarrolladores.",
+      "summary": "Se ha integrado soporte avanzado de segmentación visual y apontamiento espacial para el modelo Molmo 3 utilizando vLLM. Esto potencia las capacidades multimodales de código abierto para aplicaciones de visión por computador.",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "id": "n10",
+      "title": "La estación PBS aprende lecciones importantes tras perder acceso a 50TB de datos",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "18 de diciembre de 2026",
+      "category": "Seguridad",
+      "summary": "Tras un grave incidente que provocó la pérdida temporal de acceso a un volumen masivo de 50 terabytes de información, una emisora de PBS compartió lecciones vitales sobre recuperación ante desastres y gestión de respaldos. El caso subraya la vulnerabilidad de los archivos digitales sin redundancia adecuada.",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
     }
   ],
   "projects": [
     {
       "id": "p1",
-      "title": "Monitor de Eficiencia Energética y Metano en Centros de Datos",
+      "title": "Monitor de huella energética y emisiones de servidores",
       "stack": "Hardware & IoT",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Construye un sistema IoT para medir el consumo eléctrico y estimar la huella ambiental asociada a servidores locales.",
-      "howTo": "Se conecta un medidor inteligente al rack de servidores para capturar métricas de vatios consumidos y se procesan con un script de Python para calcular estimaciones de emisiones basadas en la red eléctrica local.",
+      "summary": "Construye un medidor físico con sensores de corriente para estimar el impacto ambiental y emisiones asociadas de tus equipos.",
+      "howTo": "Se conecta un sensor de potencia inteligente a la línea eléctrica del servidor y se extraen los datos mediante ESP32 para calcular el consumo en tiempo real y su equivalencia en emisiones.",
       "needs": [
         "ESP32",
-        "Sensor PZEM-004T",
-        "Raspberry Pi"
+        "Sensor de corriente PZEM-004T",
+        "Pantalla OLED"
       ],
       "skills": [
-        "Python",
-        "MQTT",
-        "IoT Hardware"
+        "IoT",
+        "Cálculo energético",
+        "Microcontroladores"
       ],
       "tags": [
-        "sostenibilidad",
-        "iot",
-        "energia"
+        "Energía",
+        "Sostenibilidad",
+        "Hardware"
       ],
       "steps": [
-        "Configurar el sensor PZEM-004T al ESP32 para leer voltaje y corriente.",
-        "Programar el microcontrolador para enviar datos vía MQTT a un servidor local.",
-        "Desplegar un panel en Grafana para visualizar el consumo en tiempo real."
+        "Cablear el sensor PZEM-004T al ESP32 de forma segura.",
+        "Programar el microcontrolador para leer voltaje, corriente y potencia activa.",
+        "Configurar una interfaz local para visualizar el consumo acumulado."
       ]
     },
     {
       "id": "p2",
-      "title": "Asistente de Visión Computarizada Multimodal con Molmo 3 y vLLM",
+      "title": "Analizador visual de imágenes con Molmo 3 y vLLM",
       "stack": "Visión & Audio",
       "difficulty": "Intermedio",
       "duration": "4 horas",
-      "summary": "Implementa un pipeline local para segmentar y analizar imágenes y vídeos utilizando los últimos avances en modelos abiertos.",
-      "howTo": "Se configura un servidor vLLM optimizado para ejecutar Molmo 3, permitiendo que una aplicación web capture fotogramas y devuelva análisis espaciales detallados.",
+      "summary": "Implementa un script local para extraer segmentaciones y coordenadas espaciales precisas desde imágenes usando modelos multimodales.",
+      "howTo": "Se despliega el motor vLLM con soporte para Molmo 3 mediante contenedores y se crea una interfaz web simple para enviar imágenes y recibir mapas de segmentación.",
       "needs": [
-        "GPU NVIDIA de gama media",
+        "GPU dedicada",
         "Docker",
-        "Python 3.11"
+        "Python"
       ],
       "skills": [
+        "Visión por computador",
         "vLLM",
-        "Docker",
-        "FastAPI"
+        "Python"
       ],
       "tags": [
-        "vision",
-        "ia",
-        "multimodal"
+        "IA",
+        "Visión",
+        "OpenSource"
       ],
       "steps": [
-        "Desplegar el contenedor de vLLM con soporte para Molmo 3.",
-        "Crear una API ligera en FastAPI que reciba peticiones de imagen.",
-        "Procesar la respuesta JSON espacial para renderizar capas visuales en el cliente."
+        "Configurar el entorno de ejecución de vLLM optimizado para la GPU.",
+        "Descargar y cargar los pesos del modelo Molmo 3.",
+        "Desarrollar un script en Python para procesar consultas visuales automatizadas."
       ]
     },
     {
       "id": "p3",
-      "title": "Escáner Automatizado de Fugas de Datos y Skimming en E-commerce",
+      "title": "Escáner local de vulnerabilidades críticas en Windows",
       "stack": "Ciberseguridad",
       "difficulty": "Accesible",
-      "duration": "3 horas",
-      "summary": "Desarrolla una herramienta de auditoría para detectar scripts maliciosos de robo de tarjetas en sitios web de comercio electrónico.",
-      "howTo": "Un script automatizado analiza el DOM y las peticiones de red de una tienda online en busca de patrones de código de skimming conocidos.",
+      "duration": "2 horas",
+      "summary": "Diseña una herramienta en PowerShell que audite los parches instalados y alerte sobre fallas de seguridad masivas en sistemas Windows.",
+      "howTo": "El script consulta el registro del sistema y los metadatos de actualizaciones recientes para contrastarlos con una lista local de vulnerabilidades críticas conocidas.",
       "needs": [
-        "Node.js",
-        "Puppeteer",
-        "Lista de dominios sospechosos"
+        "Windows 10/11",
+        "PowerShell",
+        "Base de datos de CVEs"
       ],
       "skills": [
-        "JavaScript",
-        "Web Scraping",
-        "Seguridad Web"
+        "Scripting",
+        "Auditoría de sistemas",
+        "Seguridad en Windows"
       ],
       "tags": [
-        "ciberseguridad",
-        "auditoria",
-        "web"
+        "Seguridad",
+        "Windows",
+        "Auditoría"
       ],
       "steps": [
-        "Configurar Puppeteer para simular la navegación de un usuario en el sitio web objetivo.",
-        "Interceptar y registrar todos los scripts externos cargados durante la sesión.",
-        "Analizar las firmas de código en busca de exfiltración de datos hacia dominios no reconocidos."
+        "Escribir las rutinas de PowerShell para listar parches instalados (HotFixes).",
+        "Crear un diccionario JSON con las firmas de las vulnerabilidades críticas recientes.",
+        "Generar un reporte HTML con el estado de cumplimiento del equipo."
       ]
     },
     {
       "id": "p4",
-      "title": "Agente de Escritorio Autónomo Controlado por Voz con API de Audio",
+      "title": "Agente de programación autónomo optimizado con adaptadores LoRA",
       "stack": "Agentes & Dev",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Crea un asistente personal de escritorio capaz de ejecutar tareas cotidianas en tu sistema operativo mediante comandos de voz.",
-      "howTo": "Se integra un modelo de reconocimiento de voz y ejecución de herramientas locales para traducir órdenes habladas en acciones del sistema de archivos o navegador.",
+      "summary": "Configura un agente de desarrollo local usando adaptadores eficientes para tareas de refactorización y escritura de código.",
+      "howTo": "Se integra un modelo base compatible con adaptadores LoRA mediante un framework de agentes para permitirle leer repositorios locales y sugerir mejoras.",
       "needs": [
-        "Python",
-        "PyAutoGUI",
-        "Modelo de transcripción de voz"
+        "Modelo Qwen o similar",
+        "Adaptadores LoRA",
+        "Framework de agentes"
       ],
       "skills": [
-        "Automatización",
-        "APIs de IA",
-        "Desarrollo de Agentes"
+        "Ingeniería de Prompts",
+        "Fine-tuning ligero",
+        "Desarrollo de software"
       ],
       "tags": [
-        "agentes",
-        "voz",
-        "automatizacion"
+        "Agentes",
+        "Código",
+        "LoRA"
       ],
       "steps": [
-        "Capturar el flujo de audio del micrófono en tiempo real.",
-        "Enviar el audio a un servicio de transcripción y parsear la intención con un LLM.",
-        "Ejecutar el script correspondiente en el sistema operativo mediante bibliotecas de control."
+        "Cargar el modelo base y acoplar el adaptador especializado en razonamiento de código.",
+        "Configurar las herramientas de lectura y escritura de archivos para el agente.",
+        "Ejecutar pruebas en un repositorio local de código fuente."
       ]
     },
     {
       "id": "p5",
-      "title": "Optimizador Local de Prompts Médicos con EmbeddingGemma",
+      "title": "Sistema automatizado de respaldos con redundancia y alertas",
       "stack": "Automatización",
       "difficulty": "Accesible",
-      "duration": "4 horas",
-      "summary": "Diseña un sistema de búsqueda semántica especializada en literatura médica utilizando incrustaciones vectoriales optimizadas.",
-      "howTo": "Se indexan documentos biomédicos en una base de datos vectorial utilizando el modelo EmbeddingGemma para permitir consultas precisas y rápidas.",
+      "duration": "3 horas",
+      "summary": "Crea un flujo automatizado para respaldar bases de datos y archivos críticos con verificación de integridad y notificaciones.",
+      "howTo": "Mediante scripts programados con tareas del sistema y herramientas de compresión, se generan copias cifradas que se envían a almacenamiento remoto, notificando cualquier fallo.",
       "needs": [
-        "Python",
-        "ChromaDB",
-        "Transformers"
+        "Servidor o PC de respaldo",
+        "Restic o Borg Backup",
+        "Webhook de notificación"
       ],
       "skills": [
-        "RAG",
-        "Embeddings",
-        "Procesamiento de Texto"
+        "Administración de sistemas",
+        "Automatización",
+        "Seguridad de datos"
       ],
       "tags": [
-        "salud",
-        "embeddings",
-        "rag"
+        "Backups",
+        "Automatización",
+        "DevOps"
       ],
       "steps": [
-        "Cargar y fragmentar los textos biomédicos de prueba.",
-        "Generar vectores utilizando el modelo EmbeddingGemma e indexarlos en ChromaDB.",
-        "Implementar una interfaz de consulta por consola para recuperar fragmentos relevantes."
+        "Definir las rutas críticas de archivos y bases de datos a respaldar.",
+        "Configurar la herramienta de respaldo cifrado hacia un destino seguro.",
+        "Programar alertas automáticas ante errores en el proceso."
       ]
     }
   ],
   "tools": [
     {
       "id": "t1",
-      "title": "Flujo de Auditoría Web Automática",
+      "title": "Gestor inteligente de respaldos con alertas automatizadas",
       "category": "Automatización",
-      "badge": "Seguridad Proactiva",
-      "whatItDoes": "Automatiza la revisión semanal de vulnerabilidades y scripts de terceros en tiendas online para prevenir ataques de skimming.",
-      "stackFlow": "Puppeteer → GitHub Actions → Alerta en Slack",
-      "tip": "Programa la ejecución semanal para detectar cambios no autorizados en el código fuente de tu pasarela de pagos."
+      "badge": "Prevención",
+      "whatItDoes": "Automatiza copias de seguridad incrementales con verificación de integridad para evitar pérdidas catastróficas de datos.",
+      "stackFlow": "Restic → Almacenamiento Remoto → Webhook de Discord/Telegram",
+      "tip": "Realiza siempre pruebas de restauración periódicas para asegurar que tus respaldos sean totalmente funcionales."
     },
     {
       "id": "t2",
-      "title": "Entorno Local Multimodal Rápido",
+      "title": "Inferencia visual local ultrarrápida con Molmo y vLLM",
       "category": "IA Local",
-      "badge": "Alto Rendimiento",
-      "whatItDoes": "Permite ejecutar modelos de visión y lenguaje avanzados de código abierto directamente en hardware local con mínima latencia.",
-      "stackFlow": "vLLM → Ollama → Interfaz Web Local",
-      "tip": "Asegúrate de ajustar los parámetros de cuantización para aprovechar al máximo la memoria VRAM de tu tarjeta gráfica."
+      "badge": "Multimodal",
+      "whatItDoes": "Permite procesar imágenes, segmentaciones y consultas espaciales en hardware local de manera eficiente y privada.",
+      "stackFlow": "vLLM Server → Molmo 3 Weights → Interfaz API REST",
+      "tip": "Asegúrate de ajustar los parámetros de cuantización para maximizar los fotogramas o imágenes procesadas por segundo."
     },
     {
       "id": "t3",
-      "title": "Gestor de Asistentes de Escritorio por Voz",
+      "title": "Control de voz manos libres para entornos de desarrollo",
       "category": "Productividad",
-      "badge": "Manos Libres",
-      "whatItDoes": "Convierte la voz en comandos ejecutables dentro del sistema operativo para agilizar tareas repetitivas de oficina.",
-      "stackFlow": "Micrófono USB → Transcriptor Local → PyAutoGUI",
-      "tip": "Define palabras clave estrictas para evitar que comandos accidentales ejecuten acciones no deseadas en tu ordenador."
+      "badge": "Voz",
+      "whatItDoes": "Facilita la navegación e interacción con herramientas de escritorio mediante comandos de voz avanzados.",
+      "stackFlow": "Audio del Micrófono → Motor de Reconocimiento de Voz → Acciones en el Sistema",
+      "tip": "Configura palabras clave de activación cortas para agilizar la interacción diaria con tu entorno de trabajo."
     },
     {
       "id": "t4",
-      "title": "Pipeline de Embeddings para Ciencia de Datos",
+      "title": "Adaptación ligera de modelos para asistentes de código",
       "category": "Dev & Código",
-      "badge": "Vectorización",
-      "whatItDoes": "Procesa y vectoriza grandes volúmenes de documentos técnicos y científicos para motores de búsqueda semántica ultraprecisos.",
-      "stackFlow": "Python Script → EmbeddingGemma → ChromaDB",
-      "tip": "Utiliza lotes pequeños al procesar PDFs médicos densos para evitar desbordamientos de memoria en la GPU."
+      "badge": "Eficiencia",
+      "whatItDoes": "Incorpora adaptadores LoRA especializados en programación para potenciar las capacidades de razonamiento de modelos abiertos.",
+      "stackFlow": "Modelo Base (ej. Qwen) → Adaptador LoRA Específico → Entorno de IDE",
+      "tip": "Utiliza adaptadores específicos para el lenguaje de programación en el que estés trabajando para obtener mejores resultados."
     },
     {
       "id": "t5",
-      "title": "Monitor de Hardware y Consumo Energético",
+      "title": "Escáner preventivo de parches y vulnerabilidades en sistemas",
       "category": "Hardware & IoT",
-      "badge": "Sostenibilidad",
-      "whatItDoes": "Mide en tiempo real la energía consumida por equipos de cómputo y servidores para optimizar costes y huella de carbono.",
-      "stackFlow": "ESP32 con PZEM → MQTT Broker → Dashboard Grafana",
-      "tip": "Calibra el sensor de corriente utilizando un multímetro estándar antes de realizar mediciones de larga duración."
+      "badge": "Seguridad",
+      "whatItDoes": "Revisa de manera continua el estado de actualización del sistema operativo para bloquear vectores de ataque masivos.",
+      "stackFlow": "PowerShell Script → Base de Datos de CVEs → Reporte de Alerta",
+      "tip": "Programa este escaneo de forma automatizada cada vez que se encienda el equipo para mantener una postura de seguridad proactiva."
     }
   ]
 }
