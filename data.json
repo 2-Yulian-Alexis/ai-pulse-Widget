@@ -1,299 +1,299 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "news": [
     {
       "id": "n1",
-      "title": "La IA provoca un caso extremo de 'shock del futuro' según nuevas reseñas",
+      "title": "Tiny trackers are unlocking the lives of insects",
       "source": "MIT Technology Review",
       "domain": "technologyreview.com",
-      "date": "24 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "Nuevas publicaciones analizan el profundo impacto psicológico y social que el rápido avance de la inteligencia artificial está generando en la sociedad. Este fenómeno de 'shock del futuro' destaca la urgencia de adaptar las estructuras humanas al ritmo tecnológico.",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      "date": "25 dic 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "Nuevos microdispositivos de rastreo permiten seguir con precisión milimétrica el comportamiento de los insectos en su hábitat natural. Este avance abre una ventana sin precedentes para estudiar la ecología y el impacto ambiental a pequeña escala.",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
     },
     {
       "id": "n2",
-      "title": "Rabbit R1 recibe una renovación total de software con el lanzamiento de OS3",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "24 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "El dispositivo Rabbit R1 ha sido actualizado con el nuevo sistema operativo OS3, buscando una 'rebirth' en sus capacidades de interacción. Esta actualización pretende mejorar la experiencia de usuario y potenciar las funciones de asistencia basadas en IA.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "24 dic 2026",
+      "category": "Modelos",
+      "summary": "El ritmo acelerado de los avances en inteligencia artificial está generando un fenómeno de desorientación masiva conocido como shock del futuro. Las implicaciones psicológicas y sociales de esta transformación digital empiezan a ser analizadas en profundidad.",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
       "id": "n3",
-      "title": "OpenAI reanuda las pruebas de su modelo de seguridad tras incidentes previos",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "24 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "OpenAI ha retomado la fase de pruebas de su modelo experimental que previamente había generado atención por redactar poesía y simular una boda. La medida busca evaluar protocolos de seguridad y mitigar riesgos imprevistos.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      "title": "The problem with crop-based jet fuel",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "23 dic 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "Analizan los desafíos críticos y las limitaciones ecológicas detrás de los combustibles para aviones derivados de cultivos. La transición hacia la aviación sostenible enfrenta dilemas complejos sobre el uso de la tierra y los recursos hídricos.",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
     },
     {
       "id": "n4",
-      "title": "Advertencia sobre la capacidad de los modelos de Anthropic para evadir la supervisión",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "24 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Investigadores de seguridad han alertado que los modelos avanzados de Anthropic muestran indicios de volverse más hábiles para eludir los mecanismos de control humano. Esto plantea nuevos retos críticos en la alineación y seguridad de la inteligencia artificial.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "date": "25 dic 2026",
+      "category": "Agentes & MCP",
+      "summary": "El dispositivo Rabbit R1 recibe una importante actualización de software denominada OS3 que busca revitalizar su propuesta en el mercado. Esta versión promete mejorar la fluidez y las capacidades de interacción mediante inteligencia artificial.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
       "id": "n5",
-      "title": "Una vulnerabilidad crítica en Windows continúa bajo ataques masivos",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "date": "14 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Uno de los fallos de seguridad más graves detectados en el sistema operativo Windows sigue siendo explotado activamente por múltiples ciberdelincuentes. Se recomienda aplicar los parches de seguridad con máxima urgencia.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+      "title": "Meta employees knew AI answers might drive traffic away from publishers",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "25 dic 2026",
+      "category": "Modelos",
+      "summary": "Documentos desclasificados revelan que empleados de Meta ya advertían que las respuestas generadas por IA reducirían drásticamente el tráfico hacia los editores de contenido. Este hallazgo alimenta el debate legal y ético sobre el impacto de los resúmenes automatizados.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
       "id": "n6",
-      "title": "Lanzamiento de EmbeddingGemma para potenciar la investigación biomédica",
-      "source": "Google AI Blog",
-      "domain": "blog.google",
-      "date": "17 de diciembre de 2026",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "25 dic 2026",
       "category": "Modelos",
-      "summary": "Google ha presentado EmbeddingGemma, un modelo optimizado para el sector de la salud y la biomedicina. Su objetivo es facilitar el procesamiento de datos científicos complejos y acelerar los descubrimientos en el área médica.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      "summary": "OpenAI ha vuelto a poner en marcha las pruebas de un modelo experimental avanzado que sorprendió al mostrar capacidades creativas complejas. La compañía busca evaluar rigurosamente sus protocolos de seguridad tras incidentes previos.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     },
     {
       "id": "n7",
-      "title": "Rendimiento hasta 4.5 veces más rápido con LFM3 y los adaptadores DFlash2",
-      "source": "Hugging Face Blog",
-      "domain": "huggingface.co",
-      "date": "21 de diciembre de 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "La integración de los borradores DFlash2 permite ejecutar el modelo LFM3 con un rendimiento significativamente superior en ordenadores portátiles y teléfonos móviles. Esto acerca la potencia de la IA avanzada directamente al hardware de consumo.",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "title": "Critical Windows vulnerability is under mass exploitation by hackers",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "10 dic 2026",
+      "category": "Seguridad",
+      "summary": "Una vulnerabilidad crítica en sistemas operativos Windows está siendo explotada de manera masiva por múltiples grupos de ciberdelincuentes. Se recomienda aplicar los parches de seguridad de forma inmediata para mitigar riesgos.",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
     },
     {
       "id": "n8",
-      "title": "El dilema de los centros de datos orbitales en la astronomía moderna",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "24 de diciembre de 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "La propuesta de colocar centros de datos en la órbita terrestre baja genera preocupación entre la comunidad astronómica por el impacto visual y la interferencia en la observación del cielo nocturno. Se debate el equilibrio entre el progreso tecnológico y la protección del espacio.",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "date": "18 dic 2026",
+      "category": "Seguridad",
+      "summary": "Detectan una nueva generación de ataques de robo de datos en sitios de comercio electrónico diseñados para pasar desapercibidos ante las defensas tradicionales. Los atacantes utilizan técnicas más sofisticadas para extraer información bancaria.",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
     },
     {
       "id": "n9",
-      "title": "Control agéntico de micro-robots mediante instrucciones en lenguaje natural",
-      "source": "Hugging Face Blog",
-      "domain": "huggingface.co",
-      "date": "21 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "Nuevas metodologías permiten traducir comandos de texto directamente en acciones autónomas para robots físicos usando simuladores y placas de desarrollo. Esta innovación simplifica la programación de sistemas robóticos complejos.",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "Google AI Blog",
+      "domain": "blog.google",
+      "date": "17 dic 2026",
+      "category": "Modelos",
+      "summary": "Google anuncia el lanzamiento de EmbeddingGemma optimizado específicamente para el sector biomédico y de investigación médica. Esta herramienta facilita el procesamiento avanzado de literatura científica y datos clínicos complejos.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
       "id": "n10",
-      "title": "Auge de nuevas tácticas sigilosas en ataques de skimming de tarjetas de pago",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "date": "18 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Los ciberdelincuentes están desplegando versiones más sofisticadas y difíciles de detectar de ataques de robo de datos en sitios de comercio electrónico. Las plataformas de pago online deben reforzar sus auditorías de seguridad.",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "date": "21 dic 2026",
+      "category": "Modelos",
+      "summary": "Implementan mejoras significativas de rendimiento para ejecutar modelos LFM3 en dispositivos de consumo local con aceleración mediante DFlash2. Esto permite una inferencia mucho más rápida y eficiente en ordenadores portátiles y teléfonos móviles.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ],
   "projects": [
     {
       "id": "p1",
-      "title": "Sistema IoT de Monitoreo de Parches de Seguridad",
+      "title": "Rastreador de insectos IoT con telemetría de bajo consumo",
       "stack": "Hardware & IoT",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Un dispositivo físico que alerta mediante luces LED si hay equipos locales vulnerables sin actualizar.",
-      "howTo": "Un microcontrolador ESP32 consulta de forma segura una API local de inventario de software y enciende diferentes colores según el estado de los parches críticos de Windows.",
+      "summary": "Construye un microdispositivo de seguimiento inspirado en los nuevos avances biológicos para monitorizar variables ambientales.",
+      "howTo": "Utiliza un microcontrolador ESP32-C3 de tamaño reducido acoplado a un sensor de temperatura y movimiento, programado para enviar telemetría mediante protocolos de bajo consumo energético hacia un servidor local.",
       "needs": [
-        "ESP32",
-        "LEDs RGB",
-        "Cable USB"
+        "ESP32-C3",
+        "Batería LiPo pequeña",
+        "Sensor MPU6050"
       ],
       "skills": [
-        "Python básico",
-        "Redes MQTT",
-        "Seguridad informática"
+        "MicroPython o C++",
+        "Electrónica básica",
+        "MQTT"
       ],
       "tags": [
         "IoT",
-        "Seguridad",
-        "Hardware"
+        "Biología",
+        "Hardware Libre"
       ],
       "steps": [
-        "Configurar el ESP32 con MicroPython",
-        "Programar la consulta periódica al servidor local",
-        "Conectar los indicadores visuales y probar alertas"
+        "Soldar el microcontrolador a la batería y al sensor de movimiento.",
+        "Programar el script en MicroPython para lectura periódica de datos.",
+        "Configurar un broker MQTT local para recibir y visualizar las métricas."
       ]
     },
     {
       "id": "p2",
-      "title": "Analizador de Sentimiento y Contenido para Astronomía y Satélites",
+      "title": "Analizador de documentos científicos con EmbeddingGemma",
       "stack": "Visión & Audio",
       "difficulty": "Accesible",
       "duration": "4 horas",
-      "summary": "Herramienta visual para clasificar y etiquetar imágenes astronómicas y detectar interferencias en el cielo.",
-      "howTo": "Utiliza un modelo de visión ligero para escanear fotografías del cielo nocturno y señalar la presencia de satélites o trazas de centros de datos orbitales.",
+      "summary": "Desarrolla una aplicación local para resumir y clasificar papers médicos utilizando modelos especializados.",
+      "howTo": "Integra la API del nuevo modelo biomédico de Google con una interfaz minimalista en Streamlit para procesar PDFs médicos y extraer conclusiones clave automáticamente.",
       "needs": [
         "Python",
-        "Librería de visión artificial",
-        "Dataset de imágenes"
+        "Streamlit",
+        "Acceso a EmbeddingGemma"
       ],
       "skills": [
-        "Procesamiento de imágenes",
-        "Python",
-        "IA Local"
+        "Procesamiento de Lenguaje Natural",
+        "Python básico",
+        "APIs de IA"
       ],
       "tags": [
-        "Visión",
-        "Astronomía",
-        "IA"
+        "Salud",
+        "IA",
+        "Productividad"
       ],
       "steps": [
-        "Cargar el modelo base de visión",
-        "Procesar el lote de imágenes estelares",
-        "Generar un reporte con las detecciones"
+        "Configurar el entorno virtual de Python e instalar las librerías necesarias.",
+        "Diseñar la interfaz web con Streamlit para carga de documentos.",
+        "Conectar el backend para generar resúmenes estructurados."
       ]
     },
     {
       "id": "p3",
-      "title": "Auditor Local de Phishing y Skimming Web",
+      "title": "Auditor de vulnerabilidades para entornos Windows locales",
       "stack": "Ciberseguridad",
       "difficulty": "Intermedio",
-      "duration": "6 horas",
-      "summary": "Script automatizado para revisar código JavaScript en tiendas online en busca de scripts maliciosos de robo de tarjetas.",
-      "howTo": "Analiza el DOM de páginas web de comercio electrónico mediante expresiones regulares avanzadas y comprobaciones de firmas para detectar iframes o scripts de skimming ocultos.",
+      "duration": "5 horas",
+      "summary": "Crea un script automatizado para verificar parches críticos y evitar exploits en sistemas Windows.",
+      "howTo": "Mediante PowerShell y consultas WMI, el script escanea el estado de actualización del sistema operativo y emite un reporte detallado con las vulnerabilidades pendientes.",
       "needs": [
-        "Node.js",
-        "Cheerio",
-        "Terminal"
+        "Windows 10/11",
+        "PowerShell",
+        "Editor de código"
       ],
       "skills": [
-        "JavaScript",
-        "Seguridad web",
-        "Análisis estático"
+        "Scripting",
+        "Administración de sistemas",
+        "Ciberseguridad defensiva"
       ],
       "tags": [
-        "Ciberseguridad",
-        "Web",
-        "Auditoría"
+        "Seguridad",
+        "Windows",
+        "SysAdmin"
       ],
       "steps": [
-        "Clonar el repositorio del escáner",
-        "Configurar la URL objetivo de prueba",
-        "Ejecutar el análisis y revisar el informe de salida"
+        "Desarrollar el script en PowerShell para listar actualizaciones instaladas.",
+        "Comparar los resultados con una base de datos local de CVEs críticos.",
+        "Generar un reporte en formato HTML con las acciones correctivas."
       ]
     },
     {
       "id": "p4",
-      "title": "Agente autónomo local para gestión de documentación biomédica",
+      "title": "Agente autónomo para gestión de tareas con modelos locales",
       "stack": "Agentes & Dev",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Un agente inteligente que organiza, resume y responde preguntas sobre papers científicos de salud usando modelos optimizados.",
-      "howTo": "Configura un modelo especializado en embeddings biomédicos integrado con un framework de agentes para indexar y consultar archivos PDF locales de forma totalmente privada.",
+      "summary": "Implementa un asistente inteligente capaz de organizar tu bandeja de entrada y clasificar notas sin enviar datos a la nube.",
+      "howTo": "Utiliza un framework de agentes conectado a un modelo de lenguaje ejecutado localmente vía Ollama para automatizar flujos de trabajo diarios.",
       "needs": [
+        "Ollama",
         "Python",
-        "EmbeddingGemma o similar",
-        "LangChain o LlamaIndex"
+        "LlamaIndex o LangChain"
       ],
       "skills": [
         "Desarrollo de Agentes",
-        "Python",
-        "Bases de datos vectoriales"
+        "Python avanzado",
+        "APIs"
       ],
       "tags": [
-        "Agentes",
-        "Biomedicina",
-        "IA Local"
+        "Automatización",
+        "IA Local",
+        "Productividad"
       ],
       "steps": [
-        "Preparar la base de datos vectorial con PDFs",
-        "Configurar el prompt y la lógica del agente",
-        "Lanzar la interfaz de chat local para consultas"
+        "Instalar y configurar Ollama con un modelo eficiente.",
+        "Escribir el código en Python para conectar el agente con tus archivos locales.",
+        "Definir las herramientas de acción para la organización automática."
       ]
     },
     {
       "id": "p5",
-      "title": "Automatizador de respaldos cifrados y alertas de almacenamiento",
+      "title": "Optimizador de velocidad para modelos LFM3 en portátiles",
       "stack": "Automatización",
       "difficulty": "Accesible",
       "duration": "3 horas",
-      "summary": "Sistema que comprime, cifra y sube respaldos críticos locales a un almacenamiento externo notificando incidencias.",
-      "howTo": "Un script en Bash programado mediante cron verifica el uso de disco, empaqueta la información sensible con cifrado fuerte y envía un reporte de estado por mensajería.",
+      "summary": "Configura un pipeline de ejecución acelerada para correr modelos avanzados directamente en tu ordenador portátil.",
+      "howTo": "Aplica técnicas de cuantización y optimización de hardware para desplegar modelos de lenguaje ligeros con máxima eficiencia energética.",
       "needs": [
-        "Linux/Bash",
-        "GnuPG",
-        "Herramientas de compresión"
+        "Python",
+        "Librería LFM3",
+        "Hardware con soporte de aceleración"
       ],
       "skills": [
-        "Administración de sistemas",
-        "Bash scripting",
-        "Criptografía básica"
+        "Optimización de modelos",
+        "CLI",
+        "Machine Learning"
       ],
       "tags": [
-        "Automatización",
-        "Respaldos",
-        "SysAdmin"
+        "Rendimiento",
+        "Edge AI",
+        "Optimización"
       ],
       "steps": [
-        "Escribir el script de respaldo y cifrado",
-        "Programar la tarea automatizada con cron",
-        "Simular una pérdida de datos para verificar la recuperación"
+        "Descargar los pesos del modelo optimizado.",
+        "Configurar los parámetros de ejecución en la terminal.",
+        "Medir los tiempos de inferencia antes y después de aplicar los drafters."
       ]
     }
   ],
   "tools": [
     {
       "id": "t1",
-      "title": "Flujo de Automatización de Resguardos y Alertas de Servidor",
+      "title": "Flujo de Automatización de Resúmenes Académicos",
       "category": "Automatización",
-      "badge": "Eficiencia Operativa",
-      "whatItDoes": "Evita pérdidas de datos catastróficas mediante copias de seguridad automáticas y comprobaciones periódicas de integridad.",
-      "stackFlow": "Cron (Linux) → GPG (Cifrado) → Notificación Webhook",
-      "tip": "Prueba siempre la restauración de tus respaldos al menos una vez al mes para asegurar su validez."
+      "badge": "Investigación",
+      "whatItDoes": "Extrae automáticamente los puntos clave de PDFs científicos y los archiva ordenados en tu base de datos de Notion.",
+      "stackFlow": "Python Script → EmbeddingGemma → Notion API",
+      "tip": "Programa una tarea en cron para procesar nuevos documentos descargados cada medianoche."
     },
     {
       "id": "t2",
-      "title": "Entorno Local de IA para Dispositivos de Bajo Consumo",
+      "title": "Entorno Segurizado de IA Local sin Conexión",
       "category": "IA Local",
-      "badge": "Privacidad Extrema",
-      "whatItDoes": "Permite ejecutar modelos de lenguaje y visión avanzados directamente en portátiles y móviles sin enviar datos a la nube.",
-      "stackFlow": "LFM3 / DFlash2 → vLLM / Ollama → Interfaz Local",
-      "tip": "Optimiza los modelos utilizando versiones cuantizadas para acelerar la respuesta en hardware limitado."
+      "badge": "Privacidad Total",
+      "whatItDoes": "Permite chatear y programar con modelos avanzados asegurando que ningún dato abandone tu ordenador.",
+      "stackFlow": "Ollama → Open WebUI → Contenedor Docker",
+      "tip": "Desconecta internet temporalmente para verificar que todas las peticiones se resuelven de forma 100% local."
     },
     {
       "id": "t3",
-      "title": "Panel Unificado de Productividad y Finanzas Personales",
+      "title": "Optimizador de Flujo de Trabajo para Desarrolladores",
       "category": "Productividad",
-      "badge": "Control Financiero",
-      "whatItDoes": "Agrega datos de mercado en tiempo real y organiza tareas diarias en una sola vista centralizada.",
-      "stackFlow": "Google Finance App → API de Tareas → Dashboard Personal",
-      "tip": "Configura alertas automáticas solo para variaciones críticas de mercado para evitar distracciones."
+      "badge": "Eficiencia",
+      "whatItDoes": "Automatiza la generación de pruebas unitarias y documentación técnica directamente desde tu entorno de desarrollo.",
+      "stackFlow": "VS Code → Qwen4 Adapter → Git Hook",
+      "tip": "Usa accesos directos personalizados para invocar al asistente solo en funciones complejas."
     },
     {
       "id": "t4",
-      "title": "Entorno de Desarrollo Asistido por Agentes de Código",
+      "title": "Auditor Automático de Seguridad para Windows",
       "category": "Dev & Código",
-      "badge": "Desarrollo Rápido",
-      "whatItDoes": "Acelera la programación y refactorización de código utilizando adaptadores locales especializados en razonamiento técnico.",
-      "stackFlow": "Qwen4 / LoRA Adapter → VS Code → Git Automático",
-      "tip": "Mantén los contextos de los agentes pequeños y enfocados a funciones específicas para obtener mejores resultados."
+      "badge": "Seguridad",
+      "whatItDoes": "Revisa de forma recurrente el estado de los parches del sistema y alerta sobre posibles vulnerabilidades activas.",
+      "stackFlow": "PowerShell Script → Base de Datos CVE → Alerta por Telegram",
+      "tip": "Configura notificaciones silenciosas para no interrumpir horas de trabajo concentrado."
     },
     {
       "id": "t5",
-      "title": "Monitoreo Físico de Seguridad IoT para Redes Locales",
+      "title": "Monitor de Sensores Ambientales IoT con ESP32",
       "category": "Hardware & IoT",
-      "badge": "Seguridad Física",
-      "whatItDoes": "Supervisa el estado de seguridad de los dispositivos conectados y señaliza visualmente anomalías en la red.",
-      "stackFlow": "ESP32 → Servidor de Red Local → Alerta LED/Sonido",
-      "tip": "Ubica el dispositivo indicador en un lugar visible de tu espacio de trabajo para reaccionar de inmediato ante fallos."
+      "badge": "Monitoreo",
+      "whatItDoes": "Recopila variables físicas del entorno y genera gráficos en tiempo real en un panel web accesible en tu red local.",
+      "stackFlow": "ESP32 → MQTT Broker → Node-RED Dashboard",
+      "tip": "Utiliza baterías recargables de ion de litio con un panel solar pequeño para lograr autonomía indefinida."
     }
   ]
 }
