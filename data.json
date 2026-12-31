@@ -1,299 +1,299 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "news": [
     {
       "id": "n1",
-      "title": "Investigación del FBI sobre el robo de código de Gemini",
+      "title": "Investigan brecha de seguridad en el código de Google Gemini por parte del FBI",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "30 de diciembre de 2026",
+      "date": "Hoy",
       "category": "Seguridad",
-      "summary": "El FBI ha iniciado una investigación oficial sobre una brecha de seguridad que afectó al código fuente de la inteligencia artificial Gemini de Google. Este incidente pone de relieve los crecientes riesgos de ciberespionaje industrial dirigidos a los grandes modelos de lenguaje.",
+      "summary": "El FBI ha abierto una investigación sobre un presunto robo de código y datos relacionados con Google Gemini. Este incidente destaca los crecientes riesgos de ciberseguridad a los que se enfrentan los grandes desarrolladores de inteligencia artificial.",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
       "id": "n2",
-      "title": "Predicciones de ciberseguridad para 2027",
-      "source": "MIT Technology Review",
-      "domain": "technologyreview.com",
-      "date": "29 de diciembre de 2026",
-      "category": "Seguridad",
-      "summary": "Expertos en tecnología han publicado un análisis prospectivo con cuatro predicciones clave para la ciberseguridad de cara al próximo año. El informe destaca la urgencia de adaptar las defensas corporativas ante amenazas automatizadas cada vez más sofisticadas.",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-    },
-    {
-      "id": "n3",
-      "title": "El año en que la IA transformó la seguridad definitivamente",
+      "title": "El año 2026 marcó un antes y un después en la ciberseguridad impulsada por IA",
       "source": "Ars Technica",
       "domain": "arstechnica.com",
-      "date": "28 de diciembre de 2026",
+      "date": "28 Dic 2026",
       "category": "Seguridad",
-      "summary": "Un repaso detallado al impacto de la inteligencia artificial en el sector de la seguridad informática a lo largo de 2026. La adopción masiva de herramientas inteligentes ha alterado por completo tanto las tácticas defensivas como las ofensivas.",
+      "summary": "Expertos en seguridad señalan que 2026 consolidó la adopción masiva de la IA tanto para defender infraestructuras críticas como para ejecutar ataques automatizados más complejos. Esto obliga a las organizaciones a redefinir sus estrategias de protección digital.",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
     },
     {
-      "id": "n4",
-      "title": "Google elimina otra función de IA anunciada en el lanzamiento de Pixel",
+      "id": "n3",
+      "title": "Nvidia y el futuro de las startups de IA financiadas por su ecosistema neocloud",
       "source": "The Verge AI",
       "domain": "theverge.com",
-      "date": "30 de diciembre de 2026",
+      "date": "Hoy",
+      "category": "Hardware & Ciencia",
+      "summary": "Nvidia ha respaldado financieramente un ecosistema masivo de empresas emergentes de IA y proveedores de infraestructura neocloud. Sin embargo, surgen dudas sobre la sostenibilidad a largo plazo de este modelo de financiación y su impacto en la industria.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "id": "n4",
+      "title": "Google retira una función fotográfica con IA poco después de su lanzamiento",
+      "source": "The Verge AI",
+      "domain": "theverge.com",
+      "date": "Hoy",
       "category": "Modelos",
-      "summary": "Google ha retirado discretamente una característica de su línea Pixel que había generado gran expectación durante su presentación inicial. La decisión genera debate sobre la sostenibilidad y el mantenimiento a largo plazo de las funciones de IA móvil.",
+      "summary": "Google ha eliminado silenciosamente la característica de entrenamiento de cámara en sus dispositivos Pixel que había promocionado fuertemente durante su presentación. La decisión evidencia los desafíos de mantener ciertas funciones avanzadas en el mercado.",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     },
     {
       "id": "n5",
-      "title": "Avances de investigación en la era de los agentes de IA",
-      "source": "Google AI Blog",
-      "domain": "blog.google",
-      "date": "18 de diciembre de 2026",
-      "category": "Agentes & MCP",
-      "summary": "Google ha publicado su balance anual enfocado en los principales hitos científicos orientados a la automatización mediante agentes inteligentes. Estos avances marcan el camino hacia sistemas capaces de ejecutar tareas complejas con mínima intervención humana.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      "title": "Copenhague marca el camino hacia el transporte marítimo limpio",
+      "source": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "date": "31 Dic 2026",
+      "category": "Hardware & Ciencia",
+      "summary": "La capital danesa está implementando soluciones innovadoras para descarbonizar la industria naviera global. Este esfuerzo sirve como modelo piloto para reducir drásticamente las emisiones en uno de los sectores más difíciles de adaptar ecológicamente.",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
     },
     {
       "id": "n6",
-      "title": "Nvidia y la financiación de startups de IA",
-      "source": "The Verge AI",
-      "domain": "theverge.com",
-      "date": "30 de diciembre de 2026",
-      "category": "Hardware & Ciencia",
-      "summary": "La fuerte inversión realizada por Nvidia en numerosas empresas emergentes de inteligencia artificial podría enfrentar nuevos retos estratégicos. Analistas se cuestionan si el gigante de los semiconductores mantendrá su nivel de respaldo financiero en el ecosistema.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-    },
-    {
-      "id": "n7",
-      "title": "El perfil profesional del futuro: Entrenador de implantes neuronales",
+      "title": "Nuevos perfiles laborales: Entrenador de implantes neurales",
       "source": "MIT Technology Review",
       "domain": "technologyreview.com",
-      "date": "30 de diciembre de 2026",
+      "date": "30 Dic 2026",
       "category": "Hardware & Ciencia",
-      "summary": "Un análisis sobre las nuevas profesiones emergentes en la interfaz cerebro-computadora y la neurotecnología aplicada. Este rol combina conocimientos de IA, medicina y calibración de señales neuronales para mejorar la calidad de vida de los pacientes.",
+      "summary": "El avance de las interfaces cerebro-computadora está creando profesiones totalmente inéditas orientadas a calibrar y optimizar señales neuronales. Este rol anticipa cómo cambiará el mercado laboral con la llegada masiva de neurotecnologías.",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
     },
     {
-      "id": "n8",
-      "title": "Control agéntico en simulación con Isaac Sim y Jetson",
+      "id": "n7",
+      "title": "Lanzamiento de Agentic Resource Discovery y Banyan para conectar agentes a datos abiertos",
       "source": "Hugging Face Blog",
       "domain": "huggingface.co",
-      "date": "21 de diciembre de 2026",
+      "date": "30 Dic 2026",
       "category": "Agentes & MCP",
-      "summary": "Demostración técnica sobre cómo conectar instrucciones en lenguaje natural con el control robótico en entornos simulados y hardware de borde. Esto facilita el desarrollo de aplicaciones de robótica autónoma más flexibles y adaptables.",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "summary": "Hugging Face ha presentado Banyan y Agentic Resource Discovery 1.0, herramientas diseñadas para permitir que los agentes de IA descubran y utilicen fuentes de datos abiertos en tiempo real de forma autónoma. Esto amplía notablemente las capacidades operativas de los asistentes inteligentes.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "id": "n8",
+      "title": "Modelos LFM3 hasta 4.5 veces más rápidos en portátiles y móviles con DFlash2",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "date": "21 Dic 2026",
+      "category": "Modelos",
+      "summary": "La integración de los borradores DFlash2 permite ejecutar el modelo LFM3 con una aceleración notable en hardware de consumo local. Esto facilita el despliegue eficiente de IA avanzada directamente en smartphones y ordenadores portátiles.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     },
     {
       "id": "n9",
-      "title": "Nuevos adaptadores Qwen4 para codificación agéntica eficiente",
+      "title": "Control agéntico de micro-robots en simulación con Jetson Orin Nano",
       "source": "Hugging Face Blog",
       "domain": "huggingface.co",
-      "date": "18 de diciembre de 2026",
-      "category": "Modelos",
-      "summary": "Se han presentado adaptadores LoRA optimizados para la familia de modelos Qwen4, permitiendo una programación autónoma eficiente en diferentes niveles de razonamiento. Esta optimización reduce el coste computacional en tareas de desarrollo asistido.",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      "date": "21 Dic 2026",
+      "category": "Agentes & MCP",
+      "summary": "Una nueva demostración combina instrucciones en lenguaje natural con el control directo de hardware robótico en Isaac Sim usando Nvidia Jetson Orin Nano. El avance acerca la automatización física inteligente a dispositivos informáticos de borde.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
     },
     {
       "id": "n10",
-      "title": "Balance climático global y tecnológico de 2026",
+      "title": "Clima 2026: Luces y sombras en el balance anual de tecnologías verdes",
       "source": "MIT Technology Review",
       "domain": "technologyreview.com",
-      "date": "30 de diciembre de 2026",
+      "date": "30 Dic 2026",
       "category": "Hardware & Ciencia",
-      "summary": "Un resumen crítico de los avances y retrocesos en materia climática durante el año que concluye, evaluando el papel de la tecnología en la sostenibilidad. El informe destaca tanto los récords de energías limpias como los desafíos pendientes.",
+      "summary": "El balance climático del año muestra grandes avances en energía renovable y captura de carbono, pero también resalta los persistentes retos de emisiones globales. El informe subraya la urgencia de acelerar la transición energética.",
       "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
     }
   ],
   "projects": [
     {
       "id": "p1",
-      "title": "Simulador de control robótico con instrucciones en lenguaje natural",
+      "title": "Monitor de Sensores Ambientales con Jetson Nano y Alertas Agénticas",
       "stack": "Hardware & IoT",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Desarrolla un sistema local capaz de interpretar órdenes escritas y traducirlas en comandos de movimiento para un robot virtual.",
-      "howTo": "Se integra un modelo ligero de lenguaje con un entorno de simulación para interpretar prompts y convertirlos en secuencias de acción robótica.",
+      "summary": "Crea un sistema de monitoreo ambiental conectado a agentes locales para interpretar anomalías climáticas.",
+      "howTo": "Se conectan sensores de temperatura y calidad del aire a una placa Jetson Orin Nano, procesando los datos localmente mediante modelos ligeros para activar alertas automáticas ante cambios críticos.",
       "needs": [
-        "Python",
-        "Isaac Sim o ROS",
-        "Modelo de lenguaje local"
+        "Jetson Orin Nano",
+        "Sensor DHT22",
+        "Módulo de conectividad Wi-Fi"
       ],
       "skills": [
-        "Robótica",
-        "Python",
-        "Prompts avanzados"
+        "Python básico",
+        "IoT",
+        "Linux en borde"
       ],
       "tags": [
-        "Robótica",
-        "IA",
-        "Simulación"
+        "hardware",
+        "iot",
+        "clima"
       ],
       "steps": [
-        "Configurar el entorno de simulación 3D",
-        "Conectar la API del modelo local para procesar comandos",
-        "Mapear el texto procesado a coordenadas de movimiento"
+        "Configurar el entorno de desarrollo en Jetson Orin Nano",
+        "Conectar y calibrar los sensores ambientales",
+        "Programar el script en Python para analizar lecturas y enviar notificaciones"
       ]
     },
     {
       "id": "p2",
-      "title": "Analizador local de fotogramas con modelos de visión avanzados",
+      "title": "Clasificador Local de Imágenes y Metadatos Fotográficos con LFM3",
       "stack": "Visión & Audio",
       "difficulty": "Accesible",
       "duration": "3 horas",
-      "summary": "Crea una herramienta que procesa transmisiones de video para detectar objetos y segmentar elementos en tiempo real.",
-      "howTo": "Utiliza librerías de ejecución local para analizar fotogramas de una cámara web utilizando modelos multimodales optimizados.",
+      "summary": "Organiza y etiqueta tu galería de fotos personal de forma totalmente local utilizando modelos optimizados.",
+      "howTo": "Aprovechando la velocidad de los modelos LFM3 y aceleradores locales, el script escanea una carpeta de imágenes, genera descripciones semánticas y organiza los archivos por categorías de manera automática.",
       "needs": [
-        "Python",
-        "vLLM",
-        "Cámara web"
+        "Python 3.10+",
+        "Librería vLLM o similar",
+        "Carpeta local de imágenes"
       ],
       "skills": [
-        "Procesamiento de video",
         "Python",
-        "IA multimodal"
+        "Procesamiento de imágenes",
+        "Modelos locales"
       ],
       "tags": [
-        "Visión artificial",
-        "Modelos",
-        "Python"
+        "vision",
+        "ia-local",
+        "fotos"
       ],
       "steps": [
-        "Instalar las dependencias de inferencia de video",
-        "Capturar la señal de la cámara web con Python",
-        "Enviar los fotogramas al modelo multimodal y mostrar resultados"
+        "Instalar dependencias y descargar los pesos del modelo compatible",
+        "Escribir el script para recorrer el directorio de imágenes",
+        "Ejecutar la clasificación y comprobar la organización de archivos"
       ]
     },
     {
       "id": "p3",
-      "title": "Auditor automático de vulnerabilidades en código fuente",
+      "title": "Auditor de Vulnerabilidades y Permisos en Repositorios de Código",
       "stack": "Ciberseguridad",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Diseña un script que escanea repositorios locales en busca de fallos críticos de seguridad utilizando adaptadores especializados.",
-      "howTo": "Se combina un analizador estático de código con un modelo optimizado para programación para detectar patrones de código inseguro.",
+      "summary": "Construye una herramienta automatizada para detectar brechas de seguridad y credenciales expuestas en proyectos.",
+      "howTo": "Utilizando patrones inspirados en los incidentes recientes de seguridad en IA, la herramienta analiza commits y archivos de configuración en busca de claves filtradas y malas prácticas de control de accesos.",
       "needs": [
-        "Git",
-        "Python",
-        "Modelo de código liviano"
+        "GitPython",
+        "Modelo de análisis estático",
+        "Entorno seguro"
       ],
       "skills": [
-        "Seguridad informática",
-        "Análisis estático",
-        "Python"
+        "Ciberseguridad",
+        "Python",
+        "Control de versiones"
       ],
       "tags": [
-        "Ciberseguridad",
-        "Dev",
-        "IA"
+        "seguridad",
+        "auditoria",
+        "código"
       ],
       "steps": [
-        "Clonar y preparar el repositorio de prueba",
-        "Implementar el script de lectura de archivos de código",
-        "Generar reportes automáticos con recomendaciones de seguridad"
+        "Definir las expresiones regulares para detección de secretos",
+        "Crear el script que escanee el historial del repositorio",
+        "Generar un reporte detallado con las vulnerabilidades encontradas"
       ]
     },
     {
       "id": "p4",
-      "title": "Agente autónomo de asistencia para desarrollo de software",
+      "title": "Agente Conector de Datos Abiertos con Banyan y APIs Públicas",
       "stack": "Agentes & Dev",
       "difficulty": "Intermedio",
       "duration": "1 fin de semana",
-      "summary": "Construye un agente de desarrollo capaz de escribir pruebas unitarias y refactorizar código de forma autónoma.",
-      "howTo": "Mediante el uso de adaptadores LoRA especializados, se configura un bucle donde el agente recibe una tarea, escribe el código y verifica las pruebas.",
+      "summary": "Desarrolla un agente autónomo capaz de consultar fuentes de datos abiertas y responder preguntas complejas.",
+      "howTo": "Mediante la integración de protocolos tipo Banyan, el agente interpreta consultas en lenguaje natural, busca información en repositorios públicos de datos y sintetiza los resultados para el usuario.",
       "needs": [
-        "Python",
-        "Qwen4 adapter",
-        "Entorno de desarrollo"
+        "API Key de servicios abiertos",
+        "Framework de agentes",
+        "Python"
       ],
       "skills": [
-        "Desarrollo de software",
-        "Agentes",
-        "Testing"
+        "Desarrollo de agentes",
+        "APIs REST",
+        "Prompt engineering"
       ],
       "tags": [
-        "Agentes",
-        "Desarrollo",
-        "Automatización"
+        "agentes",
+        "datos",
+        "automatización"
       ],
       "steps": [
-        "Configurar el marco de trabajo para agentes",
-        "Integrar el adaptador de código eficiente",
-        "Ejecutar pruebas en un entorno aislado"
+        "Configurar el framework de agentes con acceso a herramientas externas",
+        "Conectar las fuentes de datos abiertos seleccionadas",
+        "Probar consultas complejas y validar la precisión de las respuestas"
       ]
     },
     {
       "id": "p5",
-      "title": "Flujo automatizado de respaldo y verificación de datos",
+      "title": "Automatizador de Resúmenes de Noticias Tecnológicas Diarias",
       "stack": "Automatización",
       "difficulty": "Accesible",
-      "duration": "4 horas",
-      "summary": "Automatiza la copia de seguridad de archivos críticos y valida su integridad mediante notificaciones inteligentes.",
-      "howTo": "Un script programado comprime directorios locales, los traslada a un almacenamiento seguro y envía un resumen generado por IA sobre el estado del respaldo.",
+      "duration": "3 horas",
+      "summary": "Crea un flujo automatizado que recopila titulares RSS, los resume y los envía a tu canal de mensajería.",
+      "howTo": "Un script programado extrae las noticias más recientes de fuentes confiables, utiliza un modelo local o API para redactar un resumen ejecutivo y lo publica automáticamente en una plataforma de chat.",
       "needs": [
-        "Bash o Python",
-        "Herramienta de compresión",
-        "API de notificaciones"
+        "Lector de feeds RSS",
+        "Acceso a API de mensajería",
+        "Python"
       ],
       "skills": [
-        "Scripting",
-        "Administración de sistemas",
-        "Automatización"
+        "Automatización",
+        "RSS",
+        "Procesamiento de texto"
       ],
       "tags": [
-        "Backup",
-        "Automatización",
-        "Productividad"
+        "automatización",
+        "productividad",
+        "noticias"
       ],
       "steps": [
-        "Escribir el script de compresión de directorios",
-        "Configurar la transferencia segura al destino",
-        "Añadir el reporte automático de estado"
+        "Configurar el parser de feeds RSS para los medios objetivo",
+        "Integrar la lógica de resumen de texto",
+        "Programar la tarea automática para ejecución diaria"
       ]
     }
   ],
   "tools": [
     {
       "id": "t1",
-      "title": "Sincronizador Inteligente de Respaldos",
+      "title": "Pipeline de Resumen y Alertas RSS con IA Local",
       "category": "Automatización",
-      "badge": "Productividad",
-      "whatItDoes": "Automatiza copias de seguridad locales y en la nube con validación mediante resúmenes de IA.",
-      "stackFlow": "Script de respaldo → Compresión segura → Notificación con resumen",
-      "tip": "Programa ejecuciones nocturnas para evitar consumo de recursos en horas pico."
+      "badge": "Productividad Diaria",
+      "whatItDoes": "Automatiza la lectura de múltiples fuentes de noticias tecnológicas, filtrando el ruido y generando boletines personalizados listos para leer por la mañana.",
+      "stackFlow": "Feed RSS → Script Python con LFM3 → Notificación en Telegram",
+      "tip": "Configura filtros por palabras clave para recibir únicamente noticias sobre los temas que te interesan."
     },
     {
       "id": "t2",
-      "title": "Inferencia Local Ultra Rápida",
+      "title": "Ejecución Local de Modelos Multimodales con vLLM",
       "category": "IA Local",
-      "badge": "Rendimiento",
-      "whatItDoes": "Permite ejecutar modelos de lenguaje complejos directamente en ordenadores portátiles y dispositivos móviles.",
-      "stackFlow": "Modelo LFM3 → Acelerador DFlash2 → Ejecución local fluida",
-      "tip": "Asegúrate de actualizar los controladores de hardware para maximizar la velocidad de procesamiento."
+      "badge": "Máximo Rendimiento",
+      "whatItDoes": "Permite servir modelos avanzados de lenguaje y visión directamente en tu propio hardware con una velocidad de inferencia optimizada y baja latencia.",
+      "stackFlow": "vLLM → Modelo Open Source (como Molmo o Qwen) → Interfaz Web Local",
+      "tip": "Asegúrate de ajustar los parámetros de cuantización según la memoria VRAM disponible en tu tarjeta gráfica."
     },
     {
       "id": "t3",
-      "title": "Organizador de Propósitos y Búsqueda",
+      "title": "Gestor Inteligente de Notas y Tareas con Agentes de Búsqueda",
       "category": "Productividad",
-      "badge": "Organización",
-      "whatItDoes": "Facilita la planificación de metas personales y profesionales utilizando capacidades de búsqueda avanzada.",
-      "stackFlow": "Consulta de objetivos → Motor de búsqueda asistido → Plan de acción",
-      "tip": "Utiliza prompts estructurados para obtener calendarios de tareas más realistas."
+      "badge": "Organización Pro",
+      "whatItDoes": "Organiza notas de investigación conectándolas automáticamente con fuentes externas abiertas y actualizando referencias sin intervención manual.",
+      "stackFlow": "Obsidian / Markdown → Agente de Datos Abiertos → Resumen Actualizado",
+      "tip": "Utiliza etiquetas estandarizadas en tus notas para facilitar la indexación automática por parte del agente."
     },
     {
       "id": "t4",
-      "title": "Asistente de Código Eficiente",
+      "title": "Entorno Seguro de Auditoría de Código y Secretos",
       "category": "Dev & Código",
-      "badge": "Desarrollo",
-      "whatItDoes": "Optimiza las tareas de programación y revisión de código utilizando adaptadores especializados de bajo consumo.",
-      "stackFlow": "Editor de código → Adaptador LoRA → Sugerencias optimizadas",
-      "tip": "Combina el asistente con pruebas unitarias automáticas para asegurar la calidad del código generado."
+      "badge": "Seguridad Total",
+      "whatItDoes": "Analiza repositorios locales antes de cada commit para evitar la filtración accidental de contraseñas, claves de API o vulnerabilidades críticas.",
+      "stackFlow": "Git Pre-commit Hook → Escáner de Credenciales → Alerta Bloqueante",
+      "tip": "Integra la herramienta en tu flujo de CI/CD para mantener una capa adicional de protección en el servidor."
     },
     {
       "id": "t5",
-      "title": "Simulador Robótico de Borde",
+      "title": "Banco de Pruebas IoT con Jetson Nano y Modelos en el Borde",
       "category": "Hardware & IoT",
-      "badge": "Robótica",
-      "whatItDoes": "Conecta modelos de lenguaje con plataformas de hardware embebido para control robótico en tiempo real.",
-      "stackFlow": "Instrucción de usuario → Simulación Isaac Sim → Hardware Jetson Orin",
-      "tip": "Prueba primero en entornos totalmente virtuales antes de desplegar comandos en hardware físico."
+      "badge": "Edge AI",
+      "whatItDoes": "Facilita la ejecución de modelos de visión y control robótico directamente sobre hardware compacto sin depender de servidores en la nube.",
+      "stackFlow": "Sensor / Cámara → Nvidia Jetson Orin Nano → Actuador Robótico Local",
+      "tip": "Optimiza los modelos usando formatos como TensorRT para maximizar los fotogramas por segundo en dispositivos de borde."
     }
   ]
 }
